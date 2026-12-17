@@ -19,6 +19,37 @@ uv run zensical serve
 
 Documentation is online here: <https://skaftenicki.github.io/dtu_cs_thesis/>
 
+## Adding a page
+
+1. Create `docs/my_page.md`. Start it with a short header; the page title comes from the next step.
+
+    ```markdown
+    ---
+    description: One sentence, shown on the front page and in search results.
+    stage: body
+    ---
+    ```
+
+    `stage` colours the small fish that shows where in the project the page belongs. Use `before`, `head`, `body`, `tail`
+    or `after`, a list such as `[body, tail]`, or leave it out for reference pages.
+
+2. Add the page to `nav` in `mkdocs.yaml`. It then shows up in the menu and in the chapter list on the front page.
+
+Any `- [ ]` list in a page becomes a checklist that remembers what the reader ticked.
+
+## Changing the design
+
+| What                                                  | Where                                                |
+|-------------------------------------------------------|------------------------------------------------------|
+| Colours, fonts and spacing                            | `docs/stylesheets/extra.css`, variables at the top   |
+| Front page layout                                     | `overrides/home.html`                                |
+| Date planner, markup                                  | `overrides/partials/planner.html`                    |
+| Date planner, rules for project length and deadlines  | `docs/javascripts/site.js`, "Rules" section          |
+| Small fish on each page                               | `overrides/partials/minifish.html`                   |
+| Plots (run `uv run scripts/figures.py all`)           | `scripts/figures.py`                                 |
+
+Everything else comes from Zensical's own theme, so `uv lock --upgrade-package zensical` keeps working.
+
 ## Checking links
 
 CI checks all links with [lychee](https://lychee.cli.rs) on every pull request and once a week. It checks the built

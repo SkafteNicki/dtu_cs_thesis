@@ -1,3 +1,8 @@
+---
+description: How supervision works, and how to come prepared with progress, problems and a plan.
+stage: [head, body, tail]
+---
+
 I cannot stress enough how important it is to have meetings with your supervisor from time to time. The only cases I
 have observed where the student have failed the thesis (or close to fail) is when the student either do not care about
 their supervisor's input or when they believe that they can do everything on their own. We are here to help you, but

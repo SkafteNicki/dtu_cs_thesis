@@ -1,6 +1,11 @@
+---
+description: The fish model, your first month, literature search and the project plan.
+stage: head
+---
+
 Alright, you have now started the thesis. What do to next?
 
-## 🐟 The fish model
+## The fish model
 
 Before going into the details, it helps to have a mental model of how a thesis project usually unfolds. I like the
 "fish model" by my colleague [Jakob Bardram](https://www.bardram.net/the-art-of-doing-a-phd/). He made it for PhD
@@ -46,7 +51,7 @@ For a 5-month thesis this works out to roughly 6-7 weeks in the head, 10-11 week
 tail. These numbers are a rule of thumb, not a deadline. Still, if you are halfway through the project and the fish is
 still getting wider, bring it up at your next supervision meeting.
 
-## 🟢 The first month
+## The first month
 
 The first month of the thesis depends a lot on the project you are doing. If the project is very well-defined you will
 find that you can start coding and analyzing data right away. However, in most cases you will need to spend some time
@@ -127,7 +132,7 @@ When you are closing in on the first month you need to hand-in a project plan.
         └── uv.lock
         ```
 
-## 📚 Literature searching tips
+## Literature searching tips
 
 As part of your thesis you need to read relevant literature. This is a crucial part of the scientific process, and you
 should be able to find and understand the key papers related to your project. If you have a good strategy for searching
@@ -179,7 +184,7 @@ research, MethodsX
 See this [thesis](https://findit.dtu.dk/en/catalog/640148e491aff93c12cdefb4) which implements the strategy in during
 their literature search.
 
-## 🗓️ The project plan
+## The project plan
 
 You have two hand-ins during your thesis: a project plan precisely 1 month after starting the project and your thesis.
 The project plan is a short document (2-3 pages) where you in more details describe what you are going to be doing
@@ -228,7 +233,7 @@ The project plan should be handed in 1 month after starting the project. After r
 will be created in Campusnet <https://campusnet.dtu.dk> where you under the "Assignments" tab should be able to find the
 project plan assignment. The project plan should be handed in as a PDF file.
 
-## 📚 Keeping a logbook
+## Keeping a logbook
 
 You should really keep a logbook throughout the thesis. You are not going to remember what you did in the beginning of
 the thesis when you reach the end of the thesis, without having taken notes along the way. Here are some general ways

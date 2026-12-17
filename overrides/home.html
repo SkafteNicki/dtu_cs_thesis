@@ -1,0 +1,34 @@
+{#- Front page. Used by docs/index.md through `template: home.html`. -#}
+{% extends "main.html" %}
+{% import "partials/minifish.html" as minifish %}
+
+{% macro chapter(item) %}
+  <li>
+    <a class="chapter" href="{{ item.url | url }}">
+      <span class="chapter__fish">{% if item.meta.stage %}{{ minifish.render(item.meta.stage) }}{% endif %}</span>
+      <span class="chapter__title">{{ item.title }}</span>
+      <span class="chapter__text">{{ item.meta.description }}</span>
+    </a>
+  </li>
+{% endmacro %}
+
+{% block hero %}
+  {% include "partials/planner.html" %}
+  <section class="chapters md-grid" aria-labelledby="chapters">
+    <h2 id="chapters">Chapters</h2>
+    <ol>
+      {% for item in nav.items %}
+        {% if item.children %}
+          {% for child in item.children %}{{ chapter(child) }}{% endfor %}
+        {% elif not item.is_index %}
+          {{ chapter(item) }}
+        {% endif %}
+      {% endfor %}
+    </ol>
+  </section>
+{% endblock %}
+
+{% block content %}
+  <h2 id="about">About this guide</h2>
+  {{ page.content }}
+{% endblock %}

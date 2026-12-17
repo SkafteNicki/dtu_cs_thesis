@@ -1,3 +1,7 @@
+---
+description: Other people's advice on thesis work, papers and scientific writing.
+---
+
 1. **Saul Greenberg’s Grad Tips** (archived copy; the original page is no longer online)
     [https://web.archive.org/web/20260710080734/https://saul.cpsc.ucalgary.ca/pmwiki.php/GradTips/GradTips](https://web.archive.org/web/20260710080734/https://saul.cpsc.ucalgary.ca/pmwiki.php/GradTips/GradTips)
 

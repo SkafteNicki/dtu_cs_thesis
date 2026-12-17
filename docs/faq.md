@@ -1,3 +1,7 @@
+---
+description: Length, hours per week, student jobs and the official project period.
+---
+
 ## How long should the thesis be?
 
 40-60 pages is a good rule of thumb for a master thesis, not including preface and appendix. A bachelor thesis is

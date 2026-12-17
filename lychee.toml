@@ -29,6 +29,10 @@ include_fragments = "anchor-only"
 index_files = ["index.html"]
 
 exclude = [
+    # The canonical and "edit this page" links of a new page only work once the
+    # page is on main and deployed. Links between pages are checked on disk.
+    '^https://skaftenicki\.github\.io/dtu_cs_thesis/.',
+    '^https://github\.com/SkafteNicki/dtu_cs_thesis/edit/',
     # Bot protection on these publisher sites answers 403 to automated requests
     # (including GitHub runners) even with browser headers, although the pages
     # load fine in a browser. Last checked by hand: 2026-10-28.

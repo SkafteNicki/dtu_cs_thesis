@@ -1,4 +1,9 @@
-## 🔍 Finding a project
+---
+description: Find a project and a supervisor, read the rules, and get registered.
+stage: before
+---
+
+## Finding a project
 
 The first step in writing a thesis is to find a project to work on. The four most common ways are:
 
@@ -41,7 +46,7 @@ likely be working with data and modelling as the primary focus. That said, you c
 implementing not just a model but a hole ML system and in the same way you can put more focus on theory by
 understanding the theoretical limits of the model you are using.
 
-## 🧙‍♂️ Finding a supervisor
+## Finding a supervisor
 
 Regardless of how you find a project, you need a supervisor from DTU to register the project and guide you through the
 project (yes, also for company projects). The DTU rules state that:
@@ -90,7 +95,7 @@ You can in general find supervisors by looking at the page belonging to one of t
 </figure>
 
 
-### 🤝 How to approach a potential supervisor
+### How to approach a potential supervisor
 
 Researchers are busy people and in many cases they already have too many students to supervise. Therefore, it is
 important that you approach potential supervisors in the right way. When contacting a potential supervisor, always
@@ -211,7 +216,7 @@ Here are some common scenarios you might find yourself in when contacting a pote
     If you are unsure whom to contact, consider reaching out to the teacher of a course you found most exciting or performed well in. Alternatively, you can contact your head of studies or the study coordinator for your program, as they may have suggestions for potential supervisors.
 
 
-## 👓 Read the rules
+## Read the rules
 
 Yes, it is super boring to read the rules, but it is important to know what you are getting into and you can often
 find questions to a lot of the questions you might have. So take your time to read them at least once. The rules may
@@ -299,7 +304,7 @@ them. As an example, here are the programme specific learning objectives for the
     7️ can incorporate elements of new research, and assess ethical, societal, and responsible artificial intelligence
         implications, in the development of innovative digital media products
 
-    8️ can model user needs hierarchically as outcomes, activites and prioritized tasks and apply lean methods to
+    8️ can model user needs hierarchically as outcomes, activities and prioritized tasks and apply lean methods to
         iteratively validate solutions based on rapid prototyping
 
     9️ can develop business models to optimize value in digital media products
@@ -332,7 +337,7 @@ DTU here (the bachelor programme specifications are only available in Danish, wh
 
 If your study line is not in the list, find it through <https://student.dtu.dk/en/programme-specifications>.
 
-## 💾 Registering the project
+## Registering the project
 
 The project needs to be officially registered by your supervisor to DTU study administration. In practice this should
 be done about two weeks before you start the work. For your supervisor to register the project they need some
@@ -372,7 +377,7 @@ be done about two weeks before you start the work. For your supervisor to regist
 
 Note that the title and description should be provided in both Danish and English.
 
-## 🗣️ Setting expectations
+## Setting expectations
 
 As the final step before starting the project, you should set expectations with your supervisor. This is important to
 make sure that you are on the same page and that you know what is expected of you. Consider the following questions:

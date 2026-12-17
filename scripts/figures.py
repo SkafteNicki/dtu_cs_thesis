@@ -1,8 +1,14 @@
 import plotly.graph_objects as go
+import plotly.io as pio
 import numpy as np
 from plotly.subplots import make_subplots
 from pathlib import Path
 from typer import Typer
+
+# Same palette as docs/stylesheets/extra.css, so figures match the site
+INK, RED, PINK = "#1d1415", "#990000", "#f7bbb1"
+CORAL, PALE, GRID = "#ee8279", "#fbd5ce", "#e3dcdc"
+pio.templates["plotly"].layout.font.color = INK
 
 app = Typer(no_args_is_help=True, help="Generate figures for documentation.")
 
@@ -13,8 +19,8 @@ def quadrants():
     fig = go.Figure()
 
     # Add horizontal and vertical lines to create the quadrants
-    fig.add_hline(y=0, line_width=2, line_dash="dash", line_color="black")
-    fig.add_vline(x=0, line_width=2, line_dash="dash", line_color="black")
+    fig.add_hline(y=0, line_width=2, line_dash="dash", line_color=INK)
+    fig.add_vline(x=0, line_width=2, line_dash="dash", line_color=INK)
 
     # Add semi-transparent shapes for each quadrant
     fig.add_shape(
@@ -23,7 +29,7 @@ def quadrants():
         x1=0,
         y0=0,
         y1=1,
-        fillcolor="rgba(135, 206, 250, 0.3)",
+        fillcolor=PINK,
         line_width=0,
     )  # Top-left (Data)
     fig.add_shape(
@@ -32,7 +38,7 @@ def quadrants():
         x1=1,
         y0=0,
         y1=1,
-        fillcolor="rgba(144, 238, 144, 0.3)",
+        fillcolor=PALE,
         line_width=0,
     )  # Top-right (Modelling)
     fig.add_shape(
@@ -41,7 +47,7 @@ def quadrants():
         x1=0,
         y0=-1,
         y1=0,
-        fillcolor="rgba(255, 182, 193, 0.3)",
+        fillcolor=PALE,
         line_width=0,
     )  # Bottom-left (Software)
     fig.add_shape(
@@ -50,38 +56,38 @@ def quadrants():
         x1=1,
         y0=-1,
         y1=0,
-        fillcolor="rgba(255, 228, 181, 0.3)",
+        fillcolor=PINK,
         line_width=0,
     )  # Bottom-right (Theory)
 
-    # Add annotations for each quadrant with emojis
+    # Add annotations for each quadrant
     fig.add_annotation(
         x=-0.5,
         y=0.5,
-        text="📊 Data",
+        text="Data",
         showarrow=False,
-        font=dict(size=40, color="blue", family="Arial Black"),
+        font=dict(size=40, color=INK),
     )
     fig.add_annotation(
         x=0.5,
         y=0.5,
-        text="🧠 Modelling",
+        text="Modelling",
         showarrow=False,
-        font=dict(size=40, color="green", family="Arial Black"),
+        font=dict(size=40, color=INK),
     )
     fig.add_annotation(
         x=-0.5,
         y=-0.5,
-        text="💻 Software",
+        text="Software",
         showarrow=False,
-        font=dict(size=40, color="red", family="Arial Black"),
+        font=dict(size=40, color=INK),
     )
     fig.add_annotation(
         x=0.5,
         y=-0.5,
-        text="📚 Theory",
+        text="Theory",
         showarrow=False,
-        font=dict(size=40, color="orange", family="Arial Black"),
+        font=dict(size=40, color=INK),
     )
 
     # Add a title to the figure
@@ -96,7 +102,7 @@ def quadrants():
     # Export the figure to a PNG file
     output_path = Path("docs/figures/quadrants.png")
     output_path.parent.mkdir(parents=True, exist_ok=True)  # Ensure directory exists
-    fig.write_image(output_path)
+    fig.write_image(output_path, scale=2)
 
 
 @app.command()
@@ -116,7 +122,7 @@ def grade_distribution():
                 y=percentage,
                 text=[f"{p:.1f}%" for p in percentage],
                 textposition="outside",  # Show text above bars
-                marker=dict(color="royalblue"),  # Adjust bar color
+                marker=dict(color=RED),  # Adjust bar color
             )
         ]
     )
@@ -126,7 +132,9 @@ def grade_distribution():
         title_font_size=24,
         xaxis_title="Grade",
         yaxis_title="Percentage",
-        font=dict(size=18),
+        font=dict(size=18, color=INK),
+        plot_bgcolor="white",
+        paper_bgcolor="white",
         xaxis=dict(tickfont=dict(size=14), tickvals=grade),
         yaxis=dict(
             tickfont=dict(size=14),
@@ -139,7 +147,7 @@ def grade_distribution():
 
     output_path = Path("docs/figures/grade_distribution.png")
     output_path.parent.mkdir(parents=True, exist_ok=True)  # Ensure directory exists
-    fig.write_image(output_path)
+    fig.write_image(output_path, scale=2)
 
 
 @app.command()
@@ -161,7 +169,7 @@ def student_writing():
             y=bad_student_progress,
             mode="lines",
             name="Bad Student (Last Minute)",
-            line=dict(color="#FF6B6B", width=4),
+            line=dict(color=CORAL, width=4),
             hovertemplate="<b>Bad Student</b><br>Time: %{x:.1%}<br>Progress: %{y:.1%}<extra></extra>",
         ),
         secondary_y=False,
@@ -173,7 +181,7 @@ def student_writing():
             y=good_student_progress,
             mode="lines",
             name="Good Student (Gradual)",
-            line=dict(color="#4ECDC4", width=4),
+            line=dict(color=RED, width=4),
             hovertemplate="<b>Good Student</b><br>Time: %{x:.1%}<br>Progress: %{y:.1%}<extra></extra>",
         ),
         secondary_y=False,
@@ -186,7 +194,7 @@ def student_writing():
         y0=0,
         x1=1.0,
         y1=1,
-        line=dict(color="red", width=2, dash="dash"),
+        line=dict(color=INK, width=2, dash="dash"),
     )
     fig.add_shape(
         type="rect",
@@ -194,7 +202,7 @@ def student_writing():
         y0=0,
         x1=1.0,
         y1=1,
-        fillcolor="red",
+        fillcolor=RED,
         opacity=0.1,
         line_width=0,
     )
@@ -211,14 +219,14 @@ def student_writing():
             range=[0, 1],
             dtick=0.2,
             tickformat=",.0%",
-            gridcolor="lightgray",
+            gridcolor=GRID,
         ),
         yaxis=dict(
             title="Progress",
             range=[0, 1],
             dtick=0.2,
             tickformat=",.0%",
-            gridcolor="lightgray",
+            gridcolor=GRID,
         ),
         plot_bgcolor="white",
         paper_bgcolor="white",
@@ -226,7 +234,7 @@ def student_writing():
             x=0.02,
             y=0.98,
             bgcolor="rgba(255,255,255,0.9)",
-            bordercolor="lightgray",
+            bordercolor=GRID,
             borderwidth=1,
         ),
         width=900,
@@ -241,7 +249,7 @@ def student_writing():
             text="DEADLINE",
             showarrow=False,
             textangle=-90,
-            font=dict(color="red", size=12, weight="bold"),
+            font=dict(color=INK, size=12, weight="bold"),
             bgcolor="white",
         ),
         dict(
@@ -250,7 +258,7 @@ def student_writing():
             text="PANIC ZONE",
             showarrow=False,
             textangle=-90,
-            font=dict(color="red", size=14, weight="bold"),
+            font=dict(color=INK, size=14, weight="bold"),
             bgcolor="white",
         ),
         dict(
@@ -258,7 +266,7 @@ def student_writing():
             y=0.7,
             text="Steady Progress",
             showarrow=False,
-            font=dict(color="#2E8B57", size=12, weight="bold"),
+            font=dict(color=RED, size=12, weight="bold"),
             bgcolor="white",
         ),
         dict(
@@ -269,7 +277,7 @@ def student_writing():
             arrowhead=2,
             ax=50,
             ay=-30,
-            font=dict(color="#FF6B6B", size=12, weight="bold"),
+            font=dict(color=INK, size=12, weight="bold"),
             bgcolor="white",
         ),
     ]
@@ -279,25 +287,24 @@ def student_writing():
 
     output_path = Path("docs/figures/student_writing.png")
     output_path.parent.mkdir(parents=True, exist_ok=True)  # Ensure directory exists
-    fig.write_image(output_path)
+    fig.write_image(output_path, scale=2)
 
 
 @app.command()
 def fish_model():
     # Adapted from the "fish model" by Jakob E. Bardram (2007)
     head_end, body_end = 1 / 3, 5 / 6
-    theory_color, empirical_color = "rgba(70, 130, 200, {})", "rgba(120, 170, 70, {})"
 
     fig = go.Figure()
 
     # Upper half is theoretical work, lower half is empirical work
     parts = [
-        ([0, head_end, head_end], [0, 1, 0], theory_color.format(0.55)),  # head
-        ([0, head_end, head_end], [0, -1, 0], empirical_color.format(0.45)),
-        ([head_end, head_end, body_end], [0, 1, 0], theory_color.format(0.85)),  # body
-        ([head_end, head_end, body_end], [0, -1, 0], empirical_color.format(0.75)),
-        ([body_end, 1, 1], [0, 0.75, 0], theory_color.format(1.0)),  # tail
-        ([body_end, 1, 1], [0, -0.75, 0], empirical_color.format(0.95)),
+        ([0, head_end, head_end], [0, 1, 0], PINK),  # head
+        ([0, head_end, head_end], [0, -1, 0], CORAL),
+        ([head_end, head_end, body_end], [0, 1, 0], PALE),  # body
+        ([head_end, head_end, body_end], [0, -1, 0], "#f39b92"),
+        ([body_end, 1, 1], [0, 0.75, 0], PINK),  # tail
+        ([body_end, 1, 1], [0, -0.75, 0], CORAL),
     ]
     for x, y, color in parts:
         fig.add_trace(
@@ -314,7 +321,7 @@ def fish_model():
 
     # Time axis, the line between head and body, and the milestones
     fig.add_shape(
-        type="line", x0=-0.03, x1=1.05, y0=0, y1=0, line=dict(color="black", width=2)
+        type="line", x0=-0.03, x1=1.05, y0=0, y1=0, line=dict(color=INK, width=2)
     )
     fig.add_shape(
         type="line",
@@ -322,13 +329,13 @@ def fish_model():
         x1=head_end,
         y0=-1.05,
         y1=1.05,
-        line=dict(color="black", width=3),
+        line=dict(color=INK, width=3),
     )
     milestones = [
-        (0, "#FFD700", "Start"),
-        (head_end, "#FF8C00", "Scope fixed"),
-        (body_end, "#FF3333", "Stop experiments"),
-        (1, "#990000", "Hand-in"),
+        (0, "white", "Start"),
+        (head_end, "white", "Scope fixed"),
+        (body_end, "white", "Stop experiments"),
+        (1, "white", "Hand-in"),
     ]
     for x, color, label in milestones:
         fig.add_trace(
@@ -336,7 +343,7 @@ def fish_model():
                 x=[x],
                 y=[0],
                 mode="markers",
-                marker=dict(size=18, color=color, line=dict(color="black", width=1.5)),
+                marker=dict(size=18, color=color, line=dict(color=INK, width=1.5)),
                 hoverinfo="skip",
             )
         )
@@ -401,7 +408,7 @@ def fish_model():
 
     output_path = Path("docs/figures/fish_model.png")
     output_path.parent.mkdir(parents=True, exist_ok=True)  # Ensure directory exists
-    fig.write_image(output_path)
+    fig.write_image(output_path, scale=2)
 
 
 @app.command()

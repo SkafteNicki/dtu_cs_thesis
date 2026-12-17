@@ -1,3 +1,8 @@
+---
+description: Version control, dependencies, documentation and the HPC cluster.
+stage: body
+---
+
 Regardless of what your project scope is, you will need to write code. Importantly, the code is therefore a critical
 part of your project. This section will provide you with some guidance on how to manage your code development during
 your project. In the end of your project, I would expect you to hand in your code together with your thesis:
@@ -9,7 +14,7 @@ your project. In the end of your project, I would expect you to hand in your cod
 3. If you are under a strict NDA, you should not provide the code at all.
 
 
-## 🔄 Version control
+## Version control
 
 > Code not tracked by version control is code that does not exist.
 
@@ -25,10 +30,10 @@ If you do not know how to use Git (or are new to Git), here are some resources t
 
 * [Git Tutorial for Beginners in 1 hour](https://www.youtube.com/watch?v=8JJ101D3knE)
 
-and [this learning module](https://skaftenicki.github.io/dtu_mlops/s2_organisation_and_version_control/git/) from DTU
+and [this learning module](https://skaftenicki.github.io/dtu_mlops/latest/s2_organisation_and_version_control/git/) from DTU
 course 02476.
 
-## 📦 Dependencies
+## Dependencies
 
 Regardless of what programming language you are using, you will most likely need to use some libraries or packages that
 are not part of the standard library. These dependencies are critical to your project, and you need to manage them
@@ -77,7 +82,7 @@ properly. How you manage dependencies depends on the programming language you ar
         ]
         ```
 
-## 📝 Code documentation
+## Code documentation
 
 > Undocumented code is code that does not run.
 
@@ -108,10 +113,10 @@ code. An example
 In addition to the `README.md` file, you should preferably also document your code using appropriate comments. The
 comments should explain what the code does, not how it does it. A good example is just adding docstrings to your
 functions/classes describing what they do. For more information on good coding practices, I will refer to this
-[learning module](https://skaftenicki.github.io/dtu_mlops/s2_organisation_and_version_control/good_coding_practice/)
+[learning module](https://skaftenicki.github.io/dtu_mlops/latest/s2_organisation_and_version_control/good_coding_practice/)
 for DTU course 02476.
 
-## 🧰 Hardware
+## Hardware
 
 As any other DTU student you have access to the HPC cluster at DTU. You have hopefully already been introduced and
 used it in one of your courses. If not, you can find more information about the cluster on the

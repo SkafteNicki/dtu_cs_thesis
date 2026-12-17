@@ -1,0 +1,14 @@
+{#-
+  The small fish that shows where in the project a page belongs. Reads `stage`
+  from the page's front matter: before, head, body, tail, after, or a list.
+-#}
+{% macro render(stage) %}
+  {% set stages = [stage] if stage is string else stage %}
+  <svg class="minifish" viewBox="0 0 152 36" aria-hidden="true" focusable="false">
+    <circle cx="5" cy="18" r="4" {% if "before" in stages %}class="on"{% endif %}/>
+    <path d="M16 18 56 1V35Z" {% if "head" in stages %}class="on"{% endif %}/>
+    <path d="M58 1.4C84 12 98 16.6 114 16.6V19.4C98 19.4 84 24 58 34.6Z" {% if "body" in stages %}class="on"{% endif %}/>
+    <path d="M116 16.6C124 16 130 12 136 8V28C130 24 124 20 116 19.4Z" {% if "tail" in stages %}class="on"{% endif %}/>
+    <circle cx="147" cy="18" r="4" {% if "after" in stages %}class="on"{% endif %}/>
+  </svg>
+{% endmacro %}

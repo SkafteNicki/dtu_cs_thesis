@@ -1,3 +1,8 @@
+---
+description: What happens in the room, how to use your slides, and how you are graded.
+stage: after
+---
+
 Yeah, you are nearly there. You handed in the thesis and you are only missing the defense. But what are the actual
 rules and format? Here is a short overview:
 
@@ -46,7 +51,7 @@ be present. You are free to invite friends and family to the defense. The format
 4. You get pulled in (without friends and family) and you are told the grade. You will most likely be given some
     feedback for you to understand why you got the grade you got.
 
-## ⚖️ Evaluation
+## Evaluation
 
 The grade is an overall assessment of the thesis project. This means that the report, the presentation and the
 questions & answers session are evaluated together and not graded separately. What we measure is how well you fulfil
