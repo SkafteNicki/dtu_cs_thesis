@@ -198,22 +198,22 @@
   font-style: normal;
 }
 
-/* PPP cycle in meetings.md, drawn by scripts/figures.py */
-.ppp {
+/* Cycles: the PPP cycle and the scientific method, drawn by scripts/figures.py */
+.cycle {
   display: block;
   width: 23rem;
   max-width: 100%;
   margin: 0 auto;
   font-family: var(--display);
 }
-.ppp :is(.ppp__title, .ppp__note) {
+.cycle :is(.cycle__title, .cycle__note) {
   fill: var(--ink);
 }
-.ppp .ppp__note {
+.cycle .cycle__note {
   font-family: var(--md-text-font-family);
   fill: var(--ink-soft);
 }
-[data-md-color-scheme="slate"] .ppp__progress {
+[data-md-color-scheme="slate"] .cycle__red {
   fill: #c01f1f; /* DTU red is too dark to read as a shape on black */
 }
 

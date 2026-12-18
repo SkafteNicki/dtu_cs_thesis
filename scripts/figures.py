@@ -415,7 +415,7 @@ def fish_model():
 def ppp_model():
     # Three fish chasing each other clockwise, with the nose as the arrowhead.
     # Written as SVG and placed inline in meetings.md, so it gets the fonts and
-    # dark mode of the site, see "PPP cycle" in docs/stylesheets/extra.css
+    # dark mode of the site, see "Cycles" in docs/stylesheets/extra.css
     center, radius, half_width, span = 300, 216, 68, 112
     parts = [
         ("Progress", RED, "#ffffff"),
@@ -440,11 +440,12 @@ def ppp_model():
     )
 
     svg = [
-        '<svg class="ppp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 570" '
+        '<svg class="cycle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 570" '
         'role="img" aria-label="The PPP cycle: progress, problems, plan, and back to '
         'progress at the next meeting" font-family="sans-serif" text-anchor="middle">'
     ]
     for i, (label, color, text_color) in enumerate(parts):
+        red = ' class="cycle__red"' if color == RED else ""
         middle = 120 * i  # where the fish is widest and the label sits
         angles = middle + span * (head - t)
         outline = [point(a, radius + w) for a, w in zip(angles, thickness)]
@@ -453,7 +454,7 @@ def ppp_model():
         eye_x, eye_y = point(middle + span * (head - 0.12), radius + 10)
         x, y = point(middle - 2, radius)
         svg += [
-            f'<g class="ppp__{label.lower()}" fill="{color}">',
+            f'<g{red} fill="{color}">',
             f'<path d="{path}"/>',
             f'<g fill="{text_color}">',
             f'<circle cx="{eye_x:.1f}" cy="{eye_y:.1f}" r="5.5"/>',
@@ -461,12 +462,69 @@ def ppp_model():
             "</g></g>",
         ]
     svg += [
-        f'<text class="ppp__title" x="300" y="302" font-size="40" font-weight="700" fill="{INK}">PPP cycle</text>',
-        f'<text class="ppp__note" x="300" y="334" font-size="23" fill="{INK}">every meeting</text>',
+        f'<text class="cycle__title" x="300" y="302" font-size="40" font-weight="700" fill="{INK}">PPP cycle</text>',
+        f'<text class="cycle__note" x="300" y="334" font-size="23" fill="{INK}">every meeting</text>',
         "</svg>",
     ]
 
     output_path = Path("docs/figures/ppp_model.svg")
+    output_path.parent.mkdir(parents=True, exist_ok=True)  # Ensure directory exists
+    output_path.write_text("\n".join(svg) + "\n")
+
+
+@app.command()
+def scientific_method():
+    # A ring of arrows, written as inline SVG like the PPP cycle above. The
+    # hypothesis is red because that is where the research question belongs
+    center, radius, half_width, size = 300, 222, 44, 29
+    half_angle, tip = 28.8, 7  # degrees; the tip is how far the arrow points ahead
+    steps = [
+        ("Observation", PINK, INK),
+        ("Question", PALE, INK),
+        ("Hypothesis", RED, "#ffffff"),
+        ("Experiment", PINK, INK),
+        ("Result", PALE, INK),
+        ("Conclusion", PINK, INK),
+    ]
+
+    def point(angle, r):  # degrees clockwise from the top
+        a = np.radians(angle)
+        return f"{center + r * np.sin(a):.1f} {center - r * np.cos(a):.1f}"
+
+    svg = [
+        '<svg class="cycle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" '
+        'role="img" aria-label="The scientific method as a cycle: observation, question, '
+        'hypothesis, experiment, result, conclusion, and back to observation" '
+        'font-family="sans-serif" text-anchor="middle">'
+    ]
+    outer, inner = radius + half_width, radius - half_width
+    for i, (label, color, text_color) in enumerate(steps):
+        red = ' class="cycle__red"' if color == RED else ""
+        middle = 60 * i
+        start, end = middle - tip - half_angle, middle - tip + half_angle
+        arrow = (
+            f"M{point(start, outer)}A{outer} {outer} 0 0 1 {point(end, outer)}"
+            f"L{point(end + 2 * tip, radius)}L{point(end, inner)}"
+            f"A{inner} {inner} 0 0 0 {point(start, inner)}L{point(start + 2 * tip, radius)}Z"
+        )
+        # Labels follow the ring, and turn around in the lower half to stay upright
+        flip = 90 < middle < 270
+        r = radius + (0.34 if flip else -0.34) * size
+        a, b = (middle + 42, middle - 38) if flip else (middle - 38, middle + 42)
+        line = f"M{point(a, r)}A{r:.1f} {r:.1f} 0 0 {0 if flip else 1} {point(b, r)}"
+        svg += [
+            f'<path{red} fill="{color}" d="{arrow}"/>',
+            f'<path id="method-{i}" fill="none" d="{line}"/>',
+            f'<text font-size="{size}" font-weight="700" fill="{text_color}">'
+            f'<textPath href="#method-{i}" startOffset="50%">{label}</textPath></text>',
+        ]
+    svg += [
+        f'<text class="cycle__title" x="300" y="293" font-size="40" font-weight="700" fill="{INK}">The scientific</text>',
+        f'<text class="cycle__title" x="300" y="335" font-size="40" font-weight="700" fill="{INK}">method</text>',
+        "</svg>",
+    ]
+
+    output_path = Path("docs/figures/scientific_method.svg")
     output_path.parent.mkdir(parents=True, exist_ok=True)  # Ensure directory exists
     output_path.write_text("\n".join(svg) + "\n")
 
@@ -483,6 +541,8 @@ def all():
     fish_model()
     print("PPP model fig...")
     ppp_model()
+    print("Scientific method fig...")
+    scientific_method()
 
 
 if __name__ == "__main__":

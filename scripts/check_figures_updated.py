@@ -9,6 +9,7 @@ SCRIPT_OUTPUTS = {
         "docs/figures/student_writing.png",
         "docs/figures/fish_model.png",
         "docs/figures/ppp_model.svg",
+        "docs/figures/scientific_method.svg",
     ],
 }
 

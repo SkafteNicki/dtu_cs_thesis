@@ -219,11 +219,11 @@ understand what you are doing. In general the project plan should contain the fo
     literature is a good idea. Literature should here be understood as anything you have read that is relevant to
     your project, either scientific papers, books, blog posts, technical documentation, videos etc.
 
-<figure markdown="span">
-![scientific_method](figures/scientific_method.png){ width="300" }
+<figure>
+--8<-- "docs/figures/scientific_method.svg"
 <figcaption>
 The scientific method. When considering your research question you should consider the scientific method, namely that
-your research question is essentially the hypothesis you are trying to prove or disprove.
+your research question is essentially the hypothesis (in red) you are trying to prove or disprove.
 </figcaption>
 </figure>
 
