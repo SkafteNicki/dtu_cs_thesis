@@ -557,6 +557,21 @@
   }
 }
 
+/* Wrap the site name on phones, or "(unofficial)" is cut off */
+@media (max-width: 30em) {
+  .md-header__topic:first-child {
+    display: flex;
+    align-items: center;
+    height: 100%;
+  }
+  .md-header__topic:first-child .md-ellipsis {
+    white-space: normal;
+    font-size: 0.8rem;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+}
+
 @container planner (max-width: 44rem) {
   .fish__text,
   [data-leaders] {

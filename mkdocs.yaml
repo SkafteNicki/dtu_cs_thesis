@@ -1,7 +1,7 @@
-site_name: DTU Compute Thesis Guide
+site_name: DTU Compute Thesis Guide (unofficial)
 site_url: https://skaftenicki.github.io/dtu_cs_thesis/
-site_description: How to do a bachelor or master thesis at DTU Compute, from finding a supervisor to the defense.
-copyright: Written by Nicki Skafte Detlefsen. Incomplete and opinionated, so ask your supervisor too.
+site_description: Unofficial guide on how to do a bachelor or master thesis at DTU Compute, from finding a supervisor to the defense.
+copyright: Written by Nicki Skafte Detlefsen. Unofficial, incomplete and opinionated, so ask your supervisor too.
 docs_dir: docs
 site_dir: site
 repo_url: https://github.com/SkafteNicki/dtu_cs_thesis
