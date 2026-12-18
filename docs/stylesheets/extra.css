@@ -467,6 +467,53 @@
   outline-offset: 2px;
 }
 
+/* --- Large screens ------------------------------------------------------- */
+
+/* The theme stops at 61rem, which leaves a 27" screen mostly empty. From here
+   up the page follows the window, and the extra room is shared between the side
+   menus, the text and the gaps. */
+@media (min-width: 90em) {
+  .md-grid {
+    max-width: min(92vw, 92rem);
+  }
+  .md-sidebar {
+    width: clamp(12.1rem, 14vw, 16rem);
+  }
+  .md-content {
+    padding-inline: clamp(0rem, 2vw - 1rem, 2rem);
+  }
+  /* Text, boxes and figures share one column, so their edges line up */
+  .md-content__inner > :is(p, ul, ol, blockquote, .highlight) {
+    max-width: none;
+  }
+  .md-content__inner {
+    max-width: min(46rem, 100% - 2.4rem);
+  }
+  .md-content:not(:has(.planner)) > .md-content__inner {
+    margin-inline: auto !important; /* the theme sets a fixed gap per sidebar */
+  }
+}
+@media (min-width: 120em) {
+  .md-typeset {
+    font-size: 0.95rem;
+  }
+  .md-typeset :is(.admonition, details)[class] {
+    font-size: 0.86rem;
+  }
+  .md-nav {
+    font-size: 0.76rem;
+  }
+  .chapter {
+    font-size: 0.9rem;
+  }
+}
+/* Beyond 2560px everything grows with the window, as all sizes are in rem */
+@media (min-width: 160em) {
+  html {
+    font-size: max(150%, 0.9375vw);
+  }
+}
+
 /* --- Small screens ------------------------------------------------------- */
 
 /* The theme folds the side menu into the menu button at this width */
