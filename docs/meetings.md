@@ -41,8 +41,9 @@ meeting. A good mental model for supervision meetings are the PPP model:
 * **Plan**: what do you plan to work on for the next X-week period? Do you need the supervisors help at any time in
     between supervision meetings? What are your next milestones?
 
-<figure markdown="span">
-  ![scope](figures/ppp_model.png){ width="500" }
+<figure>
+--8<-- "docs/figures/ppp_model.svg"
+<figcaption>Supervision meetings are iterative, not one-offs</figcaption>
 </figure>
 
 

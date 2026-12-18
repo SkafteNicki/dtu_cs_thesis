@@ -198,6 +198,25 @@
   font-style: normal;
 }
 
+/* PPP cycle in meetings.md, drawn by scripts/figures.py */
+.ppp {
+  display: block;
+  width: 23rem;
+  max-width: 100%;
+  margin: 0 auto;
+  font-family: var(--display);
+}
+.ppp :is(.ppp__title, .ppp__note) {
+  fill: var(--ink);
+}
+.ppp .ppp__note {
+  font-family: var(--md-text-font-family);
+  fill: var(--ink-soft);
+}
+[data-md-color-scheme="slate"] .ppp__progress {
+  fill: #c01f1f; /* DTU red is too dark to read as a shape on black */
+}
+
 /* --- Checklists ---------------------------------------------------------- */
 
 .md-typeset .task-list-item {

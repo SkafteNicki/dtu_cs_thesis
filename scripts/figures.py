@@ -412,6 +412,66 @@ def fish_model():
 
 
 @app.command()
+def ppp_model():
+    # Three fish chasing each other clockwise, with the nose as the arrowhead.
+    # Written as SVG and placed inline in meetings.md, so it gets the fonts and
+    # dark mode of the site, see "PPP cycle" in docs/stylesheets/extra.css
+    center, radius, half_width, span = 300, 216, 68, 112
+    parts = [
+        ("Progress", RED, "#ffffff"),
+        ("Problems", CORAL, INK),
+        ("Plan", PINK, INK),
+    ]
+
+    def point(angle, r):  # degrees clockwise from the top
+        a = np.radians(angle)
+        return center + r * np.sin(a), center - r * np.cos(a)
+
+    # Half the thickness of the fish from nose (0) to tail (1)
+    t = np.linspace(0, 1, 61)
+    head, body_end = 0.38, 0.86
+    to_head = np.clip(t / head, 0, 1)
+    along_body = np.clip((t - head) / (body_end - head), 0, 1)
+    along_tail = np.clip((t - body_end) / (1 - body_end), 0, 1)
+    thickness = half_width * (
+        np.sin(to_head * np.pi / 2)
+        * (0.12 + 0.88 * np.cos(along_body * np.pi / 2) ** 2)
+        + 0.42 * along_tail**1.3
+    )
+
+    svg = [
+        '<svg class="ppp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 570" '
+        'role="img" aria-label="The PPP cycle: progress, problems, plan, and back to '
+        'progress at the next meeting" font-family="sans-serif" text-anchor="middle">'
+    ]
+    for i, (label, color, text_color) in enumerate(parts):
+        middle = 120 * i  # where the fish is widest and the label sits
+        angles = middle + span * (head - t)
+        outline = [point(a, radius + w) for a, w in zip(angles, thickness)]
+        outline += [point(a, radius - w) for a, w in zip(angles, thickness)][::-1]
+        path = "M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in outline) + "Z"
+        eye_x, eye_y = point(middle + span * (head - 0.12), radius + 10)
+        x, y = point(middle - 2, radius)
+        svg += [
+            f'<g class="ppp__{label.lower()}" fill="{color}">',
+            f'<path d="{path}"/>',
+            f'<g fill="{text_color}">',
+            f'<circle cx="{eye_x:.1f}" cy="{eye_y:.1f}" r="5.5"/>',
+            f'<text x="{x:.1f}" y="{y + 9:.1f}" font-size="27" font-weight="700">{label}</text>',
+            "</g></g>",
+        ]
+    svg += [
+        f'<text class="ppp__title" x="300" y="302" font-size="40" font-weight="700" fill="{INK}">PPP cycle</text>',
+        f'<text class="ppp__note" x="300" y="334" font-size="23" fill="{INK}">every meeting</text>',
+        "</svg>",
+    ]
+
+    output_path = Path("docs/figures/ppp_model.svg")
+    output_path.parent.mkdir(parents=True, exist_ok=True)  # Ensure directory exists
+    output_path.write_text("\n".join(svg) + "\n")
+
+
+@app.command()
 def all():
     print("Quadrant fig...")
     quadrants()
@@ -421,6 +481,8 @@ def all():
     student_writing()
     print("Fish model fig...")
     fish_model()
+    print("PPP model fig...")
+    ppp_model()
 
 
 if __name__ == "__main__":
