@@ -244,27 +244,30 @@
 
 /* --- Front page: planner ------------------------------------------------- */
 
+/* Sizes inside the planner use cqi: 1% of its own width, not the window's */
 .planner {
+  container: planner / inline-size;
+  margin: 1.2rem 0.8rem 0;
+  border-radius: 0.5rem;
   background: var(--dtu-red);
   color: #fff;
   font-size: 0.8rem;
 }
-.planner > .md-grid,
-.chapters {
-  width: 100%;
-  padding-inline: 0.8rem;
+.planner__inner {
+  padding: 1.8rem 1.6rem 1.5rem;
 }
-.planner > .md-grid {
-  padding-block: 2.4rem 1.8rem;
+/* Only needed where the side menu is folded away, see "Small screens" */
+.planner__jump {
+  display: none;
 }
 .planner h1 {
   margin: 0 0 1.3rem;
-  font: 700 clamp(2.3rem, 6.4vw, 4.4rem) / 0.95 var(--display);
+  font: 700 clamp(2.2rem, 7.2cqi, 4.4rem) / 0.95 var(--display);
   letter-spacing: -0.04em;
   text-wrap: balance;
 }
 .planner__form {
-  font-size: clamp(0.95rem, 1.5vw, 1.02rem);
+  font-size: 0.95rem;
   line-height: 2.1;
 }
 .planner__form :is(select, input) {
@@ -371,7 +374,7 @@
   font-weight: 500;
 }
 .dates :is(time, span) {
-  font: 700 clamp(0.8rem, 1.45vw, 1.05rem) / 1.2 var(--display);
+  font: 700 clamp(0.8rem, 1.75cqi, 1.05rem) / 1.2 var(--display);
   font-variant-numeric: tabular-nums;
 }
 
@@ -417,7 +420,10 @@
 /* --- Front page: chapters ------------------------------------------------ */
 
 .chapters {
-  padding-block: 3.2rem 1rem;
+  padding: 2.6rem 0.8rem 1.6rem;
+}
+[dir] .chapters + .md-content__inner {
+  margin-inline: 0.8rem;
 }
 .chapters h2,
 .md-typeset #about {
@@ -463,7 +469,29 @@
 
 /* --- Small screens ------------------------------------------------------- */
 
-@media (max-width: 60em) {
+/* The theme folds the side menu into the menu button at this width */
+@media (max-width: 76.234375em) {
+  .md-main__inner:has(.planner) {
+    margin-top: 0;
+  }
+  .planner {
+    margin: 0;
+    border-radius: 0;
+  }
+  .planner__inner {
+    padding-inline: 0.8rem;
+  }
+  .planner__jump {
+    display: inline-block;
+    margin-bottom: 0.8rem;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+}
+
+@container planner (max-width: 44rem) {
   .fish__text,
   [data-leaders] {
     display: none;

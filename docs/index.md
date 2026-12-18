@@ -3,7 +3,6 @@ template: home.html
 title: Doing a thesis at DTU Compute
 description: A guide for bachelor and master students, from finding a supervisor to defending the result.
 hide:
-  - navigation
   - toc
 ---
 

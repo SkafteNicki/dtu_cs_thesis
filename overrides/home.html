@@ -12,9 +12,11 @@
   </li>
 {% endmacro %}
 
-{% block hero %}
+{#- Planner and chapters sit next to the side menu, above the text from index.md -#}
+{% block container %}
+<div class="md-content" data-md-component="content">
   {% include "partials/planner.html" %}
-  <section class="chapters md-grid" aria-labelledby="chapters">
+  <section class="chapters" aria-labelledby="chapters">
     <h2 id="chapters">Chapters</h2>
     <ol>
       {% for item in nav.items %}
@@ -26,9 +28,9 @@
       {% endfor %}
     </ol>
   </section>
-{% endblock %}
-
-{% block content %}
-  <h2 id="about">About this guide</h2>
-  {{ page.content }}
+  <article class="md-content__inner md-typeset">
+    <h2 id="about">About this guide</h2>
+    {{ page.content }}
+  </article>
+</div>
 {% endblock %}
