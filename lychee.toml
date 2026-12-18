@@ -39,6 +39,8 @@ exclude = [
     '^https://www\.sciencedirect\.com/',
     '^https://www\.tandfonline\.com/',
     '^https://thereader\.mitpress\.mit\.edu/',
+    # Google Scholar does the same to GitHub runners. Last checked by hand: 2026-12-18.
+    '^https://scholar\.google\.com/',
     # Facebook answers automated requests with 400 or a login wall regardless of
     # whether the page exists, so the result says nothing about the link.
     '^https://(www\.)?facebook\.com/',
