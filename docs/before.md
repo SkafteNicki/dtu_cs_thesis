@@ -1,4 +1,9 @@
-## 🔍 Finding a project
+---
+description: Find a project and a supervisor, read the rules, and get registered.
+stage: before
+---
+
+## Finding a project
 
 The first step in writing a thesis is to find a project to work on. The four most common ways are:
 
@@ -19,8 +24,8 @@ thesis within computer science can be divided into four categories(1)
 1. :man_raising_hand: Yes, this is a brute simplification of the field of computer science, but it is a good way to
     think about what you find interesting and in my experience is still fairly covering.
 
-<figure markdown="span">
-  ![scope](figures/quadrants.png){ width="300" }
+<figure>
+--8<-- "docs/figures/quadrants.svg"
 </figure>
 
 1. **Theory**: This is the mathematical and theoretical part of computer science. It is about understanding the
@@ -41,7 +46,7 @@ likely be working with data and modelling as the primary focus. That said, you c
 implementing not just a model but a hole ML system and in the same way you can put more focus on theory by
 understanding the theoretical limits of the model you are using.
 
-## 🧙‍♂️ Finding a supervisor
+## Finding a supervisor
 
 Regardless of how you find a project, you need a supervisor from DTU to register the project and guide you through the
 project (yes, also for company projects). The DTU rules state that:
@@ -71,26 +76,24 @@ and provide you with the necessary data and information.
 
 You can in general find supervisors by looking at the page belonging to one of the 10 sections belonging to DTU Compute:
 
-| Section                      | Focus                                                                 | Link                                            |
-|------------------------------|-----------------------------------------------------------------------|-------------------------------------------------|
-| Algorithms, Logic and Graphs | Algorithms, logic, graph theory, and discrete mathematics             | <https://www.compute.dtu.dk/sections/algolog>   |
-| Cognitive Systems            | Human–machine interaction, signal processing, machine learning        | <https://www.compute.dtu.dk/sections/cogsys>    |
-| Cybersecurity Engineering    | Secure systems, cryptography, networks, and cyber-physical security   | <https://www.compute.dtu.dk/sections/cybsec>    |
-| Dynamical Systems            | Modeling, forecasting, optimization, and control of dynamic systems   | <https://www.compute.dtu.dk/sections/dynsys>    |
-| Embedded Systems Engineering | Hardware–software co-design, edge/cloud systems, dependable computing | <https://www.compute.dtu.dk/sections/emsys>     |
-| Mathematics                  | Pure and applied mathematics, algebra, analysis, geometry             | <https://www.compute.dtu.dk/sections/math>      |
-| Scientific Computing         | Numerical algorithms, modeling, simulation, and high-performance comp.| <https://www.compute.dtu.dk/sections/scicomp>   |
-| Software Systems Engineering | Software engineering, programming languages, formal methods           | <https://www.compute.dtu.dk/sections/sofsys>    |
-| Statistics and Data Analysis | Statistics, bioinformatics, data analysis, pattern recognition        | <https://www.compute.dtu.dk/sections/stat>      |
-| Visual Computing             | Image analysis, computer vision, graphics, 3D modeling                | <https://www.compute.dtu.dk/sections/viscom>    |
+| Section                                                                     | Focus                                                                      |
+|-----------------------------------------------------------------------------|----------------------------------------------------------------------------|
+| [Algorithms, Logic and Graphs](https://www.compute.dtu.dk/sections/algolog) | Algorithms, logic, graph theory, and discrete mathematics                  |
+| [Cognitive Systems](https://www.compute.dtu.dk/sections/cogsys)             | Human–machine interaction, signal processing, machine learning             |
+| [Cybersecurity Engineering](https://www.compute.dtu.dk/sections/cybsec)     | Secure systems, cryptography, networks, and cyber-physical security        |
+| [Dynamical Systems](https://www.compute.dtu.dk/sections/dynsys)             | Modeling, forecasting, optimization, and control of dynamic systems        |
+| [Embedded Systems Engineering](https://www.compute.dtu.dk/sections/emsys)   | Hardware–software co-design, edge/cloud systems, dependable computing      |
+| [Mathematics](https://www.compute.dtu.dk/sections/math)                     | Pure and applied mathematics, algebra, analysis, geometry                  |
+| [Scientific Computing](https://www.compute.dtu.dk/sections/scicomp)         | Numerical algorithms, modeling, simulation, and high-performance computing |
+| [Software Systems Engineering](https://www.compute.dtu.dk/sections/sofsys)  | Software engineering, programming languages, formal methods                |
+| [Statistics and Data Analysis](https://www.compute.dtu.dk/sections/stat)    | Statistics, bioinformatics, data analysis, pattern recognition             |
+| [Visual Computing](https://www.compute.dtu.dk/sections/viscom)              | Image analysis, computer vision, graphics, 3D modeling                     |
 
-<figure markdown="span">
-  ![scope](figures/dtu_compute_sections.png){ width="700" }
-  <figcaption> The ten sections of DTU Compute + Research & Collaborations. From https://www.compute.dtu.dk </figcaption>
-</figure>
+DTU Compute also has two units for research and collaboration with companies and the public sector:
+[Innovation](https://www.compute.dtu.dk/collaboration/innovation) and
+[Tech4Civ](https://www.compute.dtu.dk/collaboration/tech4civ).
 
-
-### 🤝 How to approach a potential supervisor
+### How to approach a potential supervisor
 
 Researchers are busy people and in many cases they already have too many students to supervise. Therefore, it is
 important that you approach potential supervisors in the right way. When contacting a potential supervisor, always
@@ -211,7 +214,7 @@ Here are some common scenarios you might find yourself in when contacting a pote
     If you are unsure whom to contact, consider reaching out to the teacher of a course you found most exciting or performed well in. Alternatively, you can contact your head of studies or the study coordinator for your program, as they may have suggestions for potential supervisors.
 
 
-## 👓 Read the rules
+## Read the rules
 
 Yes, it is super boring to read the rules, but it is important to know what you are getting into and you can often
 find questions to a lot of the questions you might have. So take your time to read them at least once. The rules may
@@ -299,7 +302,7 @@ them. As an example, here are the programme specific learning objectives for the
     7️ can incorporate elements of new research, and assess ethical, societal, and responsible artificial intelligence
         implications, in the development of innovative digital media products
 
-    8️ can model user needs hierarchically as outcomes, activites and prioritized tasks and apply lean methods to
+    8️ can model user needs hierarchically as outcomes, activities and prioritized tasks and apply lean methods to
         iteratively validate solutions based on rapid prototyping
 
     9️ can develop business models to optimize value in digital media products
@@ -332,7 +335,7 @@ DTU here (the bachelor programme specifications are only available in Danish, wh
 
 If your study line is not in the list, find it through <https://student.dtu.dk/en/programme-specifications>.
 
-## 💾 Registering the project
+## Registering the project
 
 The project needs to be officially registered by your supervisor to DTU study administration. In practice this should
 be done about two weeks before you start the work. For your supervisor to register the project they need some
@@ -372,7 +375,7 @@ be done about two weeks before you start the work. For your supervisor to regist
 
 Note that the title and description should be provided in both Danish and English.
 
-## 🗣️ Setting expectations
+## Setting expectations
 
 As the final step before starting the project, you should set expectations with your supervisor. This is important to
 make sure that you are on the same page and that you know what is expected of you. Consider the following questions:

@@ -1,4 +1,10 @@
-# Doing a thesis at DTU Compute
+---
+template: home.html
+title: Doing a thesis at DTU Compute
+description: An unofficial guide for bachelor and master students, from finding a supervisor to defending the result.
+hide:
+  - toc
+---
 
 First off, congratulations on reaching the point where you are writing your thesis! This document is intended to help
 you through the three phases of doing a thesis at DTU Compute:

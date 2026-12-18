@@ -1,6 +1,11 @@
+---
+description: The fish model, your first month, literature search and the project plan.
+stage: head
+---
+
 Alright, you have now started the thesis. What do to next?
 
-## 🐟 The fish model
+## The fish model
 
 Before going into the details, it helps to have a mental model of how a thesis project usually unfolds. I like the
 "fish model" by my colleague [Jakob Bardram](https://www.bardram.net/the-art-of-doing-a-phd/). He made it for PhD
@@ -8,8 +13,8 @@ students, but it works just as well for a thesis. The horizontal axis is time. T
 doing in parallel: theoretical work (reading, thinking, writing) goes above the line and empirical work (data, code,
 experiments) goes below it.
 
-<figure markdown="span">
-![fish_model](figures/fish_model.png){ width="800" }
+<figure>
+--8<-- "docs/figures/fish_model.svg"
 <figcaption>
 The fish model, adapted for a thesis at DTU Compute from the original by
 <a href="https://www.bardram.net/the-art-of-doing-a-phd/">Jakob E. Bardram (2007)</a>.
@@ -46,7 +51,7 @@ For a 5-month thesis this works out to roughly 6-7 weeks in the head, 10-11 week
 tail. These numbers are a rule of thumb, not a deadline. Still, if you are halfway through the project and the fish is
 still getting wider, bring it up at your next supervision meeting.
 
-## 🟢 The first month
+## The first month
 
 The first month of the thesis depends a lot on the project you are doing. If the project is very well-defined you will
 find that you can start coding and analyzing data right away. However, in most cases you will need to spend some time
@@ -127,7 +132,7 @@ When you are closing in on the first month you need to hand-in a project plan.
         └── uv.lock
         ```
 
-## 📚 Literature searching tips
+## Literature searching tips
 
 As part of your thesis you need to read relevant literature. This is a crucial part of the scientific process, and you
 should be able to find and understand the key papers related to your project. If you have a good strategy for searching
@@ -169,7 +174,7 @@ where you first plan your search  strategy by defining your search terms, inclus
 perform the search and finally selects and refine the papers you have found, see figure below.
 
 <figure markdown="span">
-![scientific_method](figures/literature_strategy.jpg){ width="300" }
+![Flowchart of a systematic literature search: planning in six steps, then searching, selecting and refining the papers](figures/literature_strategy.jpg)
 <figcaption>
 From Carrera-Rivera et al. (2022) How-to conduct a systematic literature review: A quick guide for computer science
 research, MethodsX
@@ -179,7 +184,7 @@ research, MethodsX
 See this [thesis](https://findit.dtu.dk/en/catalog/640148e491aff93c12cdefb4) which implements the strategy in during
 their literature search.
 
-## 🗓️ The project plan
+## The project plan
 
 You have two hand-ins during your thesis: a project plan precisely 1 month after starting the project and your thesis.
 The project plan is a short document (2-3 pages) where you in more details describe what you are going to be doing
@@ -214,11 +219,11 @@ understand what you are doing. In general the project plan should contain the fo
     literature is a good idea. Literature should here be understood as anything you have read that is relevant to
     your project, either scientific papers, books, blog posts, technical documentation, videos etc.
 
-<figure markdown="span">
-![scientific_method](figures/scientific_method.png){ width="300" }
+<figure>
+--8<-- "docs/figures/scientific_method.svg"
 <figcaption>
 The scientific method. When considering your research question you should consider the scientific method, namely that
-your research question is essentially the hypothesis you are trying to prove or disprove.
+your research question is essentially the hypothesis (in red) you are trying to prove or disprove.
 </figcaption>
 </figure>
 
@@ -228,7 +233,7 @@ The project plan should be handed in 1 month after starting the project. After r
 will be created in Campusnet <https://campusnet.dtu.dk> where you under the "Assignments" tab should be able to find the
 project plan assignment. The project plan should be handed in as a PDF file.
 
-## 📚 Keeping a logbook
+## Keeping a logbook
 
 You should really keep a logbook throughout the thesis. You are not going to remember what you did in the beginning of
 the thesis when you reach the end of the thesis, without having taken notes along the way. Here are some general ways

@@ -1,3 +1,8 @@
+---
+description: Where to upload, what goes in the appendix, and what to do about an NDA.
+stage: tail
+---
+
 Your thesis should be handed in as a single `.pdf` document on Campusnet <https://campusnet.dtu.dk> where you under the
 "Assignments" tab should the thesis assignment (called "Project").
 
@@ -21,7 +26,7 @@ Your thesis should be handed in as a single `.pdf` document on Campusnet <https:
 You will **not** be receiving a confirmation email when you hand in your thesis, but your supervisor will be notified
 within a couple of hours. After the deadline has passed, your supervisor will send your thesis to the examiners.
 
-## 📎 Appendix
+## Appendix
 
 In addition to the appendix you may have in the `.pdf` file of your thesis you have the option to upload supporting
 files as part of the thesis hand-in. Consider including:

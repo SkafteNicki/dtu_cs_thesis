@@ -29,12 +29,18 @@ include_fragments = "anchor-only"
 index_files = ["index.html"]
 
 exclude = [
+    # The canonical and "edit this page" links of a new page only work once the
+    # page is on main and deployed. Links between pages are checked on disk.
+    '^https://skaftenicki\.github\.io/dtu_cs_thesis/.',
+    '^https://github\.com/SkafteNicki/dtu_cs_thesis/edit/',
     # Bot protection on these publisher sites answers 403 to automated requests
     # (including GitHub runners) even with browser headers, although the pages
     # load fine in a browser. Last checked by hand: 2026-10-28.
     '^https://www\.sciencedirect\.com/',
     '^https://www\.tandfonline\.com/',
     '^https://thereader\.mitpress\.mit\.edu/',
+    # Google Scholar does the same to GitHub runners. Last checked by hand: 2026-12-18.
+    '^https://scholar\.google\.com/',
     # Facebook answers automated requests with 400 or a login wall regardless of
     # whether the page exists, so the result says nothing about the link.
     '^https://(www\.)?facebook\.com/',

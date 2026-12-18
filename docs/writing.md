@@ -1,3 +1,8 @@
+---
+description: Structure, figures, references and how to disclose generative AI.
+stage: [body, tail]
+---
+
 There is little to no formal requirements for how you should write your thesis. That said there are some common
 practices that you should follow. For example, since you are a computer science student we very much expect that you
 write your thesis in LaTex. A good starting template for your thesis is this
@@ -11,12 +16,12 @@ In terms of the [fish model](starting.md#the-fish-model), the last ~1/6 of the p
 writing. That is only enough time if you already wrote drafts of your background, method and early results during the
 body.
 
-<figure markdown="span">
-  ![scope](figures/student_writing.png){ width="700" }
-  <figcaption> Better start early on the writing process! </figcaption>
+<figure>
+--8<-- "docs/figures/student_writing.svg"
+<figcaption>Better start early on the writing process!</figcaption>
 </figure>
 
-## 🏗️ Structure
+## Structure
 
 Your thesis should follow common academic structure overall which includes but not limited to:
 
@@ -63,7 +68,7 @@ is better this way:
     [Backtesting and Deploying Systematic Trading Strategies with Machine Learning and MLOps](https://findit.dtu.dk/en/catalog/67b923eda64f3666d7ead405)
     by Nael Rashdeen
 
-## 📊 Figures
+## Figures
 
 > An image is worth a thousand words
 
@@ -86,7 +91,7 @@ Finally, remember to refer to the figures in the text and describe it at least s
 figure or do not use the figure in the text, it is a good indication that the figure is not needed and should be removed
 from your thesis.
 
-## 📖 References
+## References
 
 As part of your thesis you are required to include relevant references and citations. This is standard scientific
 practice. Importantly, anything can count as a reference. This includes but is not limited to:
@@ -105,7 +110,7 @@ have at least 30+ references. For keeping track of your references, you should u
 reference managers out there, but I would recommend [Mendeley](https://www.mendeley.com/) since DTU students gets
 extended institutional edition for free.
 
-## 🤖 Generative AI
+## Generative AI
 
 > DTU is embracing the use of AI in teaching
 
@@ -136,7 +141,7 @@ Thus, in the appendix of your thesis you should add a section where you describe
 thesis. The most up-to-date guidelines regarding DTU rules regarding the use of generative AI can be found
 [here](https://ai.dtu.dk/)
 
-# 🧩 Miscellaneous
+## Miscellaneous
 
 * You should in the introduction have one or more research questions that you try to answer in your thesis. It is
     important that you therefore in the conclusion answer these research questions clearly. It will tie the whole
@@ -194,7 +199,7 @@ thesis. The most up-to-date guidelines regarding DTU rules regarding the use of 
     \end{table}
     ```
 
-# 🔍 Supervisor Review
+## Supervisor Review
 
 If you want feedback on your thesis, ask your supervisor if they are willing to do it. There are no formal rules on how
 much/little your supervisor may help with your thesis, but ask them in good time, and they will most likely be happy to

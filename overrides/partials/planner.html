@@ -1,0 +1,77 @@
+{#-
+  The fish model as a date planner. Works without JavaScript as a static figure;
+  docs/javascripts/site.js fills in the dates. The time axis runs from x=0
+  (start) to x=1200 (hand-in), the defense sits just after.
+-#}
+<section class="planner" data-planner>
+  <div class="planner__inner">
+    <h1 id="__skip">{{ page.meta.title or page.title }}</h1>
+    <a class="planner__jump" href="#chapters">See all chapters</a>
+    <form class="planner__form" autocomplete="off">
+      I'm writing a
+      <select name="level" aria-label="Thesis type">
+        <option value="msc">master thesis</option>
+        <option value="bsc">bachelor thesis</option>
+      </select>
+      of
+      <select name="ects" aria-label="Thesis size"><option>30 ECTS</option></select>
+      starting
+      <input type="date" name="start" aria-label="Start date" required>
+      with
+      <select name="courses" aria-label="Courses in parallel">
+        <option value="0">no courses</option>
+        <option value="5">5 ECTS of courses</option>
+        <option value="10">10 ECTS of courses</option>
+        <option value="15">15 ECTS of courses</option>
+      </select>
+      on the side.
+    </form>
+
+    <div class="planner__figure">
+      <svg viewBox="-14 0 1334 452" role="img" aria-label="The fish model. The head, the first third, gets wider as you explore. The body, the middle half, narrows as you focus. The tail, the last sixth, is for writing.">
+        <g data-leaders></g>
+        <g class="fish">
+          <path class="fish__theory" d="M0 200 400 14V200Z"/>
+          <path class="fish__practice" d="M0 200 400 386V200Z"/>
+          <path class="fish__theory fish__theory--body" d="M400 14C660 122 830 186 1000 186V200H400Z"/>
+          <path class="fish__practice fish__practice--body" d="M400 386C660 278 830 214 1000 214V200H400Z"/>
+          <path class="fish__theory" d="M1000 186C1080 184 1140 140 1200 100V200H1000Z"/>
+          <path class="fish__practice" d="M1000 214C1080 216 1140 260 1200 300V200H1000Z"/>
+          <circle class="fish__eye" cx="262" cy="122" r="13"/>
+        </g>
+        <line class="axis" x1="0" x2="1320" y1="200" y2="200"/>
+        <g data-today hidden><line y1="0" y2="400"/><circle cy="200" r="13"/></g>
+        <g class="fish__text">
+          <text x="384" y="168" text-anchor="end">Explore ideas</text>
+          <text x="384" y="246" text-anchor="end">Explore the data</text>
+          <text x="420" y="136">Develop the method</text>
+          <text x="420" y="168">Start writing chapters</text>
+          <text x="420" y="246">Build the system</text>
+          <text x="420" y="278">Run experiments</text>
+          <text x="1186" y="180" text-anchor="end">Write</text>
+        </g>
+        <g data-pins></g>
+      </svg>
+      <ol class="dates" data-dates>
+        <li><b>Start</b><span>Day one</span></li>
+        <li><b>Project plan</b><span>One month in</span></li>
+        <li><b>Scope fixed</b><span>A third of the way</span></li>
+        <li><b>Stop experiments</b><span>Five sixths of the way</span></li>
+        <li><b>Hand-in</b><span>The deadline</span></li>
+        <li><b>Defense</b><span>Within two weeks</span></li>
+      </ol>
+    </div>
+
+    <div class="planner__foot">
+      <p class="planner__status" data-status hidden
+        data-before="{{ 'before/' | url }}" data-head="{{ 'starting/' | url }}" data-body="{{ 'code/' | url }}"
+        data-tail="{{ 'writing/' | url }}" data-after="{{ 'defense/' | url }}"></p>
+      <p>
+        This is the <a href="{{ 'starting/#the-fish-model' | url }}">fish model</a>: the wider the fish, the more you do in
+        parallel, with theory above the line and practice below. Dates are estimates, so check your real deadlines
+        with your supervisor.
+      </p>
+      <button type="button" data-ics hidden>Add dates to calendar</button>
+    </div>
+  </div>
+</section>

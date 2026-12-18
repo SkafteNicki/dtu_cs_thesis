@@ -1,3 +1,8 @@
+---
+description: How supervision works, and how to come prepared with progress, problems and a plan.
+stage: [head, body, tail]
+---
+
 I cannot stress enough how important it is to have meetings with your supervisor from time to time. The only cases I
 have observed where the student have failed the thesis (or close to fail) is when the student either do not care about
 their supervisor's input or when they believe that they can do everything on their own. We are here to help you, but
@@ -36,8 +41,9 @@ meeting. A good mental model for supervision meetings are the PPP model:
 * **Plan**: what do you plan to work on for the next X-week period? Do you need the supervisors help at any time in
     between supervision meetings? What are your next milestones?
 
-<figure markdown="span">
-  ![scope](figures/ppp_model.png){ width="500" }
+<figure>
+--8<-- "docs/figures/ppp_model.svg"
+<figcaption>Supervision meetings are iterative, not one-offs</figcaption>
 </figure>
 
 

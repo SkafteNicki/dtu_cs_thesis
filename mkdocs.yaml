@@ -1,34 +1,45 @@
-site_name: DTU Compute Thesis Guide
+site_name: DTU Compute Thesis Guide (unofficial)
+site_url: https://skaftenicki.github.io/dtu_cs_thesis/
+site_description: Unofficial guide on how to do a bachelor or master thesis at DTU Compute, from finding a supervisor to the defense.
+copyright: Written by Nicki Skafte Detlefsen. Unofficial, incomplete and opinionated, so ask your supervisor too.
 docs_dir: docs
 site_dir: site
 repo_url: https://github.com/SkafteNicki/dtu_cs_thesis
+edit_uri: edit/main/docs/
 
 theme:
   language: en
   name: material
-  variant: classic
+  # The design lives in overrides/ (templates) and docs/stylesheets/extra.css
+  custom_dir: overrides
+  font: false  # fonts are self-hosted, see docs/assets/fonts
   favicon: figures/Corp_Red_RGB.png
   logo: figures/Corp_Red_RGB.png
   icon:
     repo: fontawesome/brands/github
   palette:
-    # Palette toggle for light mode
-    - scheme: default
+    # Follows the reader's system setting until they use the toggle
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
       primary: custom
+      accent: custom
       toggle:
-        icon: material/brightness-7
+        icon: material/weather-night
         name: Switch to dark mode
-
-    # Palette toggle for dark mode
-    - scheme: slate
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
       primary: custom
+      accent: custom
       toggle:
-        icon: material/brightness-4
+        icon: material/weather-sunny
         name: Switch to light mode
   features:
     - navigation.instant
     - navigation.indexes
-    - navigation.expand
+    - navigation.sections
+    - navigation.top
+    - toc.follow
+    - content.action.edit
     - content.code.copy
     - content.code.annotate
     - navigation.footer
@@ -53,6 +64,7 @@ markdown_extensions:
   - tables
   - pymdownx.tasklist:
       custom_checkbox: true
+      clickable_checkbox: true  # ticks are saved by docs/javascripts/site.js
   - pymdownx.emoji:
       emoji_index: !!python/name:zensical.extensions.emoji.twemoji
       emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
@@ -73,15 +85,23 @@ extra:
 extra_css:
   - stylesheets/extra.css
 
+extra_javascript:
+  - javascripts/site.js
+
+# Adding a page here also adds it to the chapter list on the front page. The text
+# and the small fish next to it come from `description` and `stage` at the top of
+# the Markdown file, see "Adding a page" in README.md.
 nav:
-  - 🏠 Home: index.md
-  - 🚀 Before starting: before.md
-  - 📖 During the thesis:
-    - ✨ Getting started: starting.md
-    - 📅 Meetings: meetings.md
-    - 💻 Code: code.md
-    - 📝 Writing the thesis: writing.md
-    - 📬 Hand-in: handing_in.md
-  - 🎤 The Defense: defense.md
-  - 📚 Resources: resources.md
-  - ❓ FAQ: faq.md
+  - Home: index.md
+  - Before starting: before.md
+  - During the thesis:
+    - Getting started: starting.md
+    - Meetings: meetings.md
+    - Code: code.md
+    - Writing the thesis: writing.md
+    - Hand-in: handing_in.md
+  - The defense: defense.md
+  - Look things up:
+    - Checklist: checklist.md
+    - FAQ: faq.md
+    - Resources: resources.md

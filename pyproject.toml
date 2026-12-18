@@ -13,15 +13,12 @@ classifiers = [
 ]
 dependencies = [
   "cookiecutter>=2.6",
-  "kaleido>=1.0.0rc15",
   "numpy>=2.2.6",
-  "plotly>=6.0.1",
   "typer>=0.15.2",
   "zensical>=0.0.67",
 ]
 
 [dependency-groups]
 dev = [
-  "invoke>=2.2",
   "pre-commit>=4.3",
 ]

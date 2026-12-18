@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% import "partials/minifish.html" as minifish %}
+
+{% block extrahead %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{% if page.meta and page.meta.title %}{{ page.meta.title }}{% elif page.title %}{{ page.title }}{% else %}{{ config.site_name }}{% endif %}">
+  <meta property="og:description" content="{% if page.meta and page.meta.description %}{{ page.meta.description }}{% else %}{{ config.site_description }}{% endif %}">
+  <link rel="preload" href="{{ 'assets/fonts/familjen-grotesk-latin-wght-normal.woff2' | url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ 'assets/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2' | url }}" as="font" type="font/woff2" crossorigin>
+{% endblock %}
+
+{% block content %}
+  {% if page.meta and page.meta.stage %}
+    {% set names = {
+      "before": "Before the project",
+      "head": "The head: first third",
+      "body": "The body: middle half",
+      "tail": "The tail: last sixth",
+      "after": "After hand-in"
+    } %}
+    <p class="stage">
+      {{ minifish.render(page.meta.stage) }}
+      <span>
+        {%- if page.meta.stage is string -%}
+          {{ names[page.meta.stage] }}
+        {%- elif page.meta.stage | length == 2 -%}
+          From {{ page.meta.stage | first }} to {{ page.meta.stage | last }}
+        {%- else -%}
+          The whole way through
+        {%- endif -%}
+      </span>
+    </p>
+  {% endif %}
+  {% include "partials/content.html" %}
+{% endblock %}
