@@ -1,0 +1,967 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="How supervision works, and how to come prepared with progress, problems and a plan.">
+      
+      
+      
+        <link rel="canonical" href="https://skaftenicki.github.io/dtu_cs_thesis/meetings/">
+      
+      
+        <link rel="prev" href="../starting/">
+      
+      
+        <link rel="next" href="../code/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../figures/Corp_Red_RGB.png">
+      <meta name="generator" content="zensical-0.0.67">
+    
+    
+      
+        <title>Meetings - DTU Compute Thesis Guide (unofficial)</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.4ae390e2.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.96d1a7e4.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DTU Compute Thesis Guide (unofficial)">
+  <meta property="og:title" content="Meetings">
+  <meta property="og:description" content="How supervision works, and how to come prepared with progress, problems and a plan.">
+  <link rel="preload" href="../assets/fonts/familjen-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-label="Navigation"></label>
+    <div data-md-component="skip">
+      
+        <a href="#__skip" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="DTU Compute Thesis Guide (unofficial)" class="md-header__button md-logo" aria-label="DTU Compute Thesis Guide (unofficial)" data-md-component="logo">
+      
+  <img src="../figures/Corp_Red_RGB.png" alt="DTU Compute Thesis Guide (unofficial)">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            DTU Compute Thesis Guide (unofficial)
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Meetings
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+        <a href="https://github.com/SkafteNicki/dtu_cs_thesis" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5v52c0 15 12.5 23.5 27.5 17.5C441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5v-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="DTU Compute Thesis Guide (unofficial)" class="md-nav__button md-logo" aria-label="DTU Compute Thesis Guide (unofficial)" data-md-component="logo">
+      
+  <img src="../figures/Corp_Red_RGB.png" alt="DTU Compute Thesis Guide (unofficial)">
+
+    </a>
+    DTU Compute Thesis Guide (unofficial)
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/SkafteNicki/dtu_cs_thesis" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5v52c0 15 12.5 23.5 27.5 17.5C441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5v-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Home
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../before/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Before starting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  During the thesis
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  During the thesis
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../starting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Getting started
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Meetings
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../code/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Code
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../writing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Writing the thesis
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../handing_in/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Hand-in
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../defense/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The defense
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Look things up
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Look things up
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Checklist
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  FAQ
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Resources
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+  
+    
+    <p class="stage">
+      
+  
+  <svg class="minifish" viewBox="0 0 152 36" aria-hidden="true" focusable="false">
+    <circle cx="5" cy="18" r="4" />
+    <path d="M16 18 56 1V35Z" class="on"/>
+    <path d="M58 1.4C84 12 98 16.6 114 16.6V19.4C98 19.4 84 24 58 34.6Z" class="on"/>
+    <path d="M116 16.6C124 16 130 12 136 8V28C130 24 124 20 116 19.4Z" class="on"/>
+    <circle cx="147" cy="18" r="4" />
+  </svg>
+
+      <span>The whole way through</span>
+    </p>
+  
+  
+
+  
+    <a href="https://github.com/SkafteNicki/dtu_cs_thesis/edit/main/docs/meetings.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-file-pen" viewBox="0 0 24 24"><path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34"/><path d="M14 2v5a1 1 0 0 0 1 1h5M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z"/></svg>
+    </a>
+  
+  
+
+
+  <h1 id="__skip">Meetings</h1>
+
+<p>I cannot stress enough how important it is to have meetings with your supervisor from time to time. The only cases I
+have observed where the student have failed the thesis (or close to fail) is when the student either do not care about
+their supervisor's input or when they believe that they can do everything on their own. We are here to help you, but
+it is your responsibility to reach out and ask for help when needed.</p>
+<p>Depending on who your supervisor is, the supervision meetings may be organized differently. A couple of examples:</p>
+<ol>
+<li>
+<p><strong>Frequent meetings</strong>: Supervisor <em>A</em> prefer close to weekly meetings to make sure that the student is on track at
+    all times. The meetings are typically 30 minutes long, and the student is expected to prepare a short agenda for
+    each meeting.</p>
+</li>
+<li>
+<p><strong>Bi-weekly meetings</strong>: Supervisor <em>B</em> prefer bi-weekly meetings, usually 1 hour long. This gives the possibility for
+    the student to work more independently, but also means that the student needs to be better at planning their work.
+    The student is expected to prepare a short agenda for each meeting.</p>
+</li>
+<li>
+<p><strong>Ad-hoc meetings</strong>: Supervisor <em>C</em> prefer ad-hoc meetings e.g. no fixed meeting schedule. It is fully up to the
+    student to book meetings when needed. This requires that the student is very good at planning their work, and also
+    at asking for help when needed. The student is expected to prepare a short agenda for each meeting.</p>
+</li>
+<li>
+<p><strong>Group-based meetings</strong>: Supervisor <em>D</em> prefer group-based supervision meetings, where several students meet with
+    the supervisor at the same time. This has the benefit that students can help each other, and also learn from each
+    other. The meetings are typically bi-weekly, 2 hours long, and the students are expected to prepare a short agenda
+    for each meeting.</p>
+</li>
+</ol>
+<p>Regardless of the supervision style, you can see that in all cases the supervisor expects that you come prepared to the
+meeting. A good mental model for supervision meetings are the PPP model:</p>
+<ul>
+<li>
+<p><strong>Progress</strong>: what have you done since the last meeting? You should prepare and show tangible artifacts that you have
+    worked on. This can be the project plan, a literature review, some UX design, a software architecture, code, a
+    running demo, or even some hardware setup.</p>
+</li>
+<li>
+<p><strong>Problems</strong>: what problems, challenges, or questions do you have? What do you want to have your supervisor's input
+    on? If it has to do with details in a paper, some specific code etc. it is in most cases a good idea to send this to
+    your supervisor ahead of the meeting, so that they have time to prepare.</p>
+</li>
+<li>
+<p><strong>Plan</strong>: what do you plan to work on for the next X-week period? Do you need the supervisors help at any time in
+    between supervision meetings? What are your next milestones?</p>
+</li>
+</ul>
+<figure>
+<svg class="drawing" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 570" role="img" aria-label="The PPP cycle: progress, problems, plan, and back to progress at the next meeting" font-family="sans-serif" text-anchor="middle">
+<g class="drawing__red" fill="#990000">
+<path d="M446.1 140.9L443.9 132.7L441.3 124.4L438.3 116.3L434.8 108.1L430.9 100.1L426.6 92.2L421.9 84.5L416.7 77.1L411.0 69.9L405.0 63.0L398.5 56.4L391.7 50.3L384.5 44.5L376.9 39.2L369.0 34.4L360.8 30.1L352.3 26.3L343.7 23.1L334.8 20.5L325.8 18.4L316.6 17.0L307.4 16.2L298.1 16.0L288.9 16.5L279.7 17.6L270.6 19.3L261.7 21.7L252.9 24.7L244.3 28.2L236.0 32.3L228.0 36.9L220.2 41.9L212.8 47.3L205.7 53.1L198.9 59.2L192.4 65.5L186.3 72.0L180.5 78.7L175.0 85.5L169.7 92.4L164.8 99.3L160.0 106.2L155.4 113.0L151.0 119.7L146.7 126.4L142.5 132.9L138.4 139.4L134.3 145.7L130.2 151.9L126.0 158.0L121.8 163.9L117.0 169.5L111.0 174.3L104.6 179.1L98.0 183.9L91.3 188.9L84.4 194.1L77.4 199.5L70.4 205.2L63.4 211.2L132.1 237.0L130.3 229.9L128.8 222.7L127.9 215.5L127.4 208.1L127.5 200.8L128.0 193.6L129.3 186.4L131.2 179.6L134.9 173.9L139.3 168.9L144.3 164.2L149.6 159.9L155.2 156.1L161.2 152.7L167.4 149.8L173.8 147.3L180.4 145.2L187.1 143.6L193.8 142.5L200.7 141.7L207.5 141.2L214.2 141.2L220.9 141.4L227.5 141.8L233.9 142.5L240.2 143.4L246.3 144.3L252.2 145.4L258.0 146.5L263.6 147.5L269.0 148.6L274.3 149.5L279.4 150.3L284.4 151.0L289.3 151.5L294.2 151.9L299.0 152.0L303.9 151.9L308.7 151.7L313.6 151.4L318.6 150.8L323.6 150.2L328.8 149.4L334.1 148.5L339.6 147.5L345.3 146.4L351.1 145.3L357.2 144.2L363.5 143.1L370.0 142.0L376.7 141.1L383.6 140.2L390.8 139.4L398.2 138.9L405.8 138.5L413.5 138.4L421.5 138.6L429.6 139.0L437.8 139.8L446.1 140.9Z"/>
+<g fill="#ffffff">
+<circle cx="410.0" cy="102.6" r="5.5"/>
+<text x="292.5" y="93.1" font-size="27" font-weight="700">Progress</text>
+</g></g>
+<g fill="#ee8279">
+<path d="M364.7 506.1L373.0 508.3L381.4 510.1L390.0 511.6L398.8 512.7L407.6 513.3L416.6 513.5L425.7 513.3L434.7 512.5L443.8 511.2L452.8 509.4L461.7 507.1L470.4 504.3L479.0 500.9L487.4 497.0L495.5 492.5L503.4 487.6L510.8 482.2L518.0 476.3L524.7 469.9L531.0 463.1L536.8 455.9L542.1 448.3L546.9 440.4L551.1 432.2L554.7 423.6L557.7 414.9L560.2 406.0L562.0 396.9L563.2 387.7L563.8 378.4L563.9 369.2L563.4 360.0L562.4 350.8L561.0 341.8L559.1 332.9L556.9 324.1L554.3 315.5L551.4 307.1L548.2 299.0L544.9 291.0L541.4 283.2L537.9 275.7L534.3 268.3L530.6 261.1L527.0 254.1L523.4 247.2L519.9 240.4L516.5 233.6L513.2 227.0L510.0 220.3L506.9 213.7L504.5 206.8L503.3 199.2L502.4 191.3L501.5 183.1L500.6 174.8L499.5 166.2L498.3 157.5L496.9 148.5L495.2 139.5L438.5 186.1L445.5 188.0L452.5 190.4L459.3 193.2L465.9 196.5L472.2 200.2L478.2 204.3L483.7 208.9L488.6 214.0L491.8 220.0L493.9 226.4L495.5 233.0L496.5 239.8L497.0 246.6L497.0 253.4L496.4 260.2L495.4 267.0L493.8 273.8L491.9 280.4L489.5 286.8L486.8 293.1L483.8 299.2L480.5 305.1L476.9 310.8L473.3 316.3L469.5 321.5L465.6 326.5L461.7 331.3L457.8 335.9L454.0 340.4L450.3 344.7L446.7 348.9L443.2 353.0L439.9 357.0L436.8 361.0L433.9 365.0L431.2 369.1L428.7 373.2L426.3 377.4L424.1 381.7L421.9 386.1L419.9 390.7L417.9 395.4L416.0 400.3L414.2 405.3L412.3 410.6L410.4 416.0L408.4 421.6L406.3 427.4L404.1 433.4L401.8 439.6L399.3 445.9L396.6 452.4L393.6 458.9L390.4 465.6L387.0 472.3L383.2 479.1L379.1 485.9L374.6 492.7L369.9 499.4L364.7 506.1Z"/>
+<g fill="#1d1415">
+<circle cx="416.0" cy="494.0" r="5.5"/>
+<text x="490.7" y="410.4" font-size="27" font-weight="700">Problems</text>
+</g></g>
+<g fill="#f7bbb1">
+<path d="M89.2 253.0L83.2 259.1L77.3 265.4L71.7 272.1L66.4 279.2L61.4 286.5L56.8 294.2L52.5 302.2L48.6 310.4L45.2 318.9L42.2 327.6L39.8 336.4L37.9 345.5L36.5 354.6L35.7 363.8L35.5 373.1L35.9 382.3L36.8 391.5L38.4 400.6L40.5 409.6L43.3 418.5L46.6 427.1L50.5 435.5L55.0 443.6L60.0 451.4L65.6 458.8L71.6 465.8L78.2 472.3L85.1 478.4L92.5 484.1L100.2 489.3L108.1 493.9L116.4 498.1L124.8 501.9L133.3 505.1L142.0 508.0L150.7 510.4L159.4 512.4L168.1 514.1L176.8 515.5L185.3 516.6L193.8 517.5L202.1 518.2L210.3 518.7L218.4 519.2L226.3 519.5L234.1 519.9L241.7 520.3L249.2 520.7L256.6 521.1L264.0 521.7L271.3 522.4L278.5 523.7L285.6 526.5L292.9 529.7L300.4 533.0L308.1 536.3L316.1 539.7L324.3 543.0L332.7 546.2L341.4 549.3L329.4 476.9L324.2 482.0L318.7 486.9L312.8 491.3L306.7 495.4L300.4 499.0L293.8 502.1L287.0 504.6L280.2 506.3L273.4 506.1L266.7 504.7L260.2 502.8L253.9 500.3L247.8 497.4L241.9 493.9L236.2 490.0L230.8 485.7L225.8 481.0L221.1 476.0L216.6 470.7L212.6 465.2L208.8 459.5L205.3 453.7L202.2 447.8L199.3 441.9L196.7 436.0L194.3 430.1L192.0 424.4L190.0 418.7L188.0 413.2L186.2 407.8L184.4 402.6L182.5 397.5L180.7 392.7L178.8 388.0L176.7 383.5L174.6 379.1L172.3 374.8L169.9 370.7L167.2 366.6L164.5 362.5L161.5 358.5L158.4 354.5L155.1 350.4L151.7 346.2L148.1 342.0L144.4 337.6L140.5 333.1L136.5 328.4L132.4 323.5L128.2 318.4L124.0 313.0L119.8 307.5L115.5 301.6L111.4 295.5L107.3 289.1L103.3 282.5L99.4 275.5L95.8 268.3L92.4 260.8L89.2 253.0Z"/>
+<g fill="#1d1415">
+<circle cx="74.0" cy="303.5" r="5.5"/>
+<text x="116.8" y="423.5" font-size="27" font-weight="700">Plan</text>
+</g></g>
+<text class="drawing__ink" x="300" y="302" font-size="40" font-weight="700" fill="#1d1415">PPP cycle</text>
+<text class="drawing__soft" x="300" y="334" font-size="23" fill="#1d1415">every meeting</text>
+</svg>
+
+<figcaption>Supervision meetings are iterative, not one-offs</figcaption>
+</figure>
+
+<p>Supervisors are different in how they want to meet, ask if meetings should be physical or online or a mix.</p>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../starting/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Getting started">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Getting started
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../code/" class="md-footer__link md-footer__link--next" aria-label="Next: Code">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Code
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Written by Nicki Skafte Detlefsen. Unofficial, incomplete and opinionated, so ask your supervisor too.
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="mailto:nsde@dtu.dk" target="_blank" rel="noopener" title="" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m20 8-8 5-8-5V6l8 5 8-5m0-2H4c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://skaftenicki.github.io/" target="_blank" rel="noopener" title="skaftenicki.github.io" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2m-5.15 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56M14.34 14H9.66c-.1-.66-.16-1.32-.16-2s.06-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2M12 19.96c-.83-1.2-1.5-2.53-1.91-3.96h3.82c-.41 1.43-1.08 2.76-1.91 3.96M8 8H5.08A7.92 7.92 0 0 1 9.4 4.44C8.8 5.55 8.35 6.75 8 8m-2.92 8H8c.35 1.25.8 2.45 1.4 3.56A8 8 0 0 1 5.08 16m-.82-2C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2M12 4.03c.83 1.2 1.5 2.54 1.91 3.97h-3.82c.41-1.43 1.08-2.77 1.91-3.97M18.92 8h-2.95a15.7 15.7 0 0 0-1.38-3.56c1.84.63 3.37 1.9 4.33 3.56M12 2C6.47 2 2 6.5 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/SkafteNicki" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5v52c0 15 12.5 23.5 27.5 17.5C441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5v-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.instant","navigation.indexes","navigation.sections","navigation.top","toc.follow","content.action.edit","content.code.copy","content.code.annotate","navigation.footer","search.suggest","search.highlight"],"redirect":null,"search":"../assets/javascripts/workers/search.7d14d953.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.67a597eb.min.js"></script>
+      
+        <script src="../javascripts/site.js"></script>
+      
+    
+  </body>
+</html>
