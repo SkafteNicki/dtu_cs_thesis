@@ -24,8 +24,8 @@ thesis within computer science can be divided into four categories(1)
 1. :man_raising_hand: Yes, this is a brute simplification of the field of computer science, but it is a good way to
     think about what you find interesting and in my experience is still fairly covering.
 
-<figure markdown="span">
-  ![scope](figures/quadrants.png){ width="300" }
+<figure>
+--8<-- "docs/figures/quadrants.svg"
 </figure>
 
 1. **Theory**: This is the mathematical and theoretical part of computer science. It is about understanding the
@@ -76,24 +76,22 @@ and provide you with the necessary data and information.
 
 You can in general find supervisors by looking at the page belonging to one of the 10 sections belonging to DTU Compute:
 
-| Section                      | Focus                                                                 | Link                                            |
-|------------------------------|-----------------------------------------------------------------------|-------------------------------------------------|
-| Algorithms, Logic and Graphs | Algorithms, logic, graph theory, and discrete mathematics             | <https://www.compute.dtu.dk/sections/algolog>   |
-| Cognitive Systems            | Human–machine interaction, signal processing, machine learning        | <https://www.compute.dtu.dk/sections/cogsys>    |
-| Cybersecurity Engineering    | Secure systems, cryptography, networks, and cyber-physical security   | <https://www.compute.dtu.dk/sections/cybsec>    |
-| Dynamical Systems            | Modeling, forecasting, optimization, and control of dynamic systems   | <https://www.compute.dtu.dk/sections/dynsys>    |
-| Embedded Systems Engineering | Hardware–software co-design, edge/cloud systems, dependable computing | <https://www.compute.dtu.dk/sections/emsys>     |
-| Mathematics                  | Pure and applied mathematics, algebra, analysis, geometry             | <https://www.compute.dtu.dk/sections/math>      |
-| Scientific Computing         | Numerical algorithms, modeling, simulation, and high-performance comp.| <https://www.compute.dtu.dk/sections/scicomp>   |
-| Software Systems Engineering | Software engineering, programming languages, formal methods           | <https://www.compute.dtu.dk/sections/sofsys>    |
-| Statistics and Data Analysis | Statistics, bioinformatics, data analysis, pattern recognition        | <https://www.compute.dtu.dk/sections/stat>      |
-| Visual Computing             | Image analysis, computer vision, graphics, 3D modeling                | <https://www.compute.dtu.dk/sections/viscom>    |
+| Section                                                                     | Focus                                                                      |
+|-----------------------------------------------------------------------------|----------------------------------------------------------------------------|
+| [Algorithms, Logic and Graphs](https://www.compute.dtu.dk/sections/algolog) | Algorithms, logic, graph theory, and discrete mathematics                  |
+| [Cognitive Systems](https://www.compute.dtu.dk/sections/cogsys)             | Human–machine interaction, signal processing, machine learning             |
+| [Cybersecurity Engineering](https://www.compute.dtu.dk/sections/cybsec)     | Secure systems, cryptography, networks, and cyber-physical security        |
+| [Dynamical Systems](https://www.compute.dtu.dk/sections/dynsys)             | Modeling, forecasting, optimization, and control of dynamic systems        |
+| [Embedded Systems Engineering](https://www.compute.dtu.dk/sections/emsys)   | Hardware–software co-design, edge/cloud systems, dependable computing      |
+| [Mathematics](https://www.compute.dtu.dk/sections/math)                     | Pure and applied mathematics, algebra, analysis, geometry                  |
+| [Scientific Computing](https://www.compute.dtu.dk/sections/scicomp)         | Numerical algorithms, modeling, simulation, and high-performance computing |
+| [Software Systems Engineering](https://www.compute.dtu.dk/sections/sofsys)  | Software engineering, programming languages, formal methods                |
+| [Statistics and Data Analysis](https://www.compute.dtu.dk/sections/stat)    | Statistics, bioinformatics, data analysis, pattern recognition             |
+| [Visual Computing](https://www.compute.dtu.dk/sections/viscom)              | Image analysis, computer vision, graphics, 3D modeling                     |
 
-<figure markdown="span">
-  ![scope](figures/dtu_compute_sections.png){ width="700" }
-  <figcaption> The ten sections of DTU Compute + Research & Collaborations. From https://www.compute.dtu.dk </figcaption>
-</figure>
-
+DTU Compute also has two units for research and collaboration with companies and the public sector:
+[Innovation](https://www.compute.dtu.dk/collaboration/innovation) and
+[Tech4Civ](https://www.compute.dtu.dk/collaboration/tech4civ).
 
 ### How to approach a potential supervisor
 

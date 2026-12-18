@@ -1,5 +1,5 @@
-<svg class="cycle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 570" role="img" aria-label="The PPP cycle: progress, problems, plan, and back to progress at the next meeting" font-family="sans-serif" text-anchor="middle">
-<g class="cycle__red" fill="#990000">
+<svg class="drawing" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 570" role="img" aria-label="The PPP cycle: progress, problems, plan, and back to progress at the next meeting" font-family="sans-serif" text-anchor="middle">
+<g class="drawing__red" fill="#990000">
 <path d="M446.1 140.9L443.9 132.7L441.3 124.4L438.3 116.3L434.8 108.1L430.9 100.1L426.6 92.2L421.9 84.5L416.7 77.1L411.0 69.9L405.0 63.0L398.5 56.4L391.7 50.3L384.5 44.5L376.9 39.2L369.0 34.4L360.8 30.1L352.3 26.3L343.7 23.1L334.8 20.5L325.8 18.4L316.6 17.0L307.4 16.2L298.1 16.0L288.9 16.5L279.7 17.6L270.6 19.3L261.7 21.7L252.9 24.7L244.3 28.2L236.0 32.3L228.0 36.9L220.2 41.9L212.8 47.3L205.7 53.1L198.9 59.2L192.4 65.5L186.3 72.0L180.5 78.7L175.0 85.5L169.7 92.4L164.8 99.3L160.0 106.2L155.4 113.0L151.0 119.7L146.7 126.4L142.5 132.9L138.4 139.4L134.3 145.7L130.2 151.9L126.0 158.0L121.8 163.9L117.0 169.5L111.0 174.3L104.6 179.1L98.0 183.9L91.3 188.9L84.4 194.1L77.4 199.5L70.4 205.2L63.4 211.2L132.1 237.0L130.3 229.9L128.8 222.7L127.9 215.5L127.4 208.1L127.5 200.8L128.0 193.6L129.3 186.4L131.2 179.6L134.9 173.9L139.3 168.9L144.3 164.2L149.6 159.9L155.2 156.1L161.2 152.7L167.4 149.8L173.8 147.3L180.4 145.2L187.1 143.6L193.8 142.5L200.7 141.7L207.5 141.2L214.2 141.2L220.9 141.4L227.5 141.8L233.9 142.5L240.2 143.4L246.3 144.3L252.2 145.4L258.0 146.5L263.6 147.5L269.0 148.6L274.3 149.5L279.4 150.3L284.4 151.0L289.3 151.5L294.2 151.9L299.0 152.0L303.9 151.9L308.7 151.7L313.6 151.4L318.6 150.8L323.6 150.2L328.8 149.4L334.1 148.5L339.6 147.5L345.3 146.4L351.1 145.3L357.2 144.2L363.5 143.1L370.0 142.0L376.7 141.1L383.6 140.2L390.8 139.4L398.2 138.9L405.8 138.5L413.5 138.4L421.5 138.6L429.6 139.0L437.8 139.8L446.1 140.9Z"/>
 <g fill="#ffffff">
 <circle cx="410.0" cy="102.6" r="5.5"/>
@@ -17,6 +17,6 @@
 <circle cx="74.0" cy="303.5" r="5.5"/>
 <text x="116.8" y="423.5" font-size="27" font-weight="700">Plan</text>
 </g></g>
-<text class="cycle__title" x="300" y="302" font-size="40" font-weight="700" fill="#1d1415">PPP cycle</text>
-<text class="cycle__note" x="300" y="334" font-size="23" fill="#1d1415">every meeting</text>
+<text class="drawing__ink" x="300" y="302" font-size="40" font-weight="700" fill="#1d1415">PPP cycle</text>
+<text class="drawing__soft" x="300" y="334" font-size="23" fill="#1d1415">every meeting</text>
 </svg>

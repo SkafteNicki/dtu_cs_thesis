@@ -4,10 +4,10 @@ import sys
 # Map scripts to expected output files
 SCRIPT_OUTPUTS = {
     "scripts/figures.py": [
-        "docs/figures/quadrants.png",
-        "docs/figures/grade_distribution.png",
-        "docs/figures/student_writing.png",
-        "docs/figures/fish_model.png",
+        "docs/figures/quadrants.svg",
+        "docs/figures/grade_distribution.svg",
+        "docs/figures/student_writing.svg",
+        "docs/figures/fish_model.svg",
         "docs/figures/ppp_model.svg",
         "docs/figures/scientific_method.svg",
     ],

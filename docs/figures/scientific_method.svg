@@ -1,11 +1,11 @@
-<svg class="cycle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="The scientific method as a cycle: observation, question, hypothesis, experiment, result, conclusion, and back to observation" font-family="sans-serif" text-anchor="middle">
+<svg class="drawing" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="The scientific method as a cycle: observation, question, hypothesis, experiment, result, conclusion, and back to observation" font-family="sans-serif" text-anchor="middle">
 <path fill="#f7bbb1" d="M144.4 84.3A266 266 0 0 1 398.8 53.0L429.9 119.9L366.1 134.7A178 178 0 0 0 195.9 155.6L217.6 93.9Z"/>
 <path id="method-0" fill="none" d="M169.4 132.8A212.1 212.1 0 0 1 441.9 142.3"/>
 <text font-size="29" font-weight="700" fill="#1d1415"><textPath href="#method-0" startOffset="50%">Observation</textPath></text>
 <path fill="#fbd5ce" d="M409.0 57.4A266 266 0 0 1 563.3 262.1L520.9 322.4L476.2 274.6A178 178 0 0 0 373.0 137.6L437.3 125.5Z"/>
 <path id="method-1" fill="none" d="M379.5 103.3A212.1 212.1 0 0 1 507.5 344.1"/>
 <text font-size="29" font-weight="700" fill="#1d1415"><textPath href="#method-1" startOffset="50%">Question</textPath></text>
-<path class="cycle__red" fill="#990000" d="M564.6 273.1A266 266 0 0 1 464.5 509.0L391.0 502.5L410.1 439.9A178 178 0 0 0 477.1 282.0L519.7 331.7Z"/>
+<path class="drawing__red" fill="#990000" d="M564.6 273.1A266 266 0 0 1 464.5 509.0L391.0 502.5L410.1 439.9A178 178 0 0 0 477.1 282.0L519.7 331.7Z"/>
 <path id="method-2" fill="none" d="M371.6 520.5A231.9 231.9 0 0 0 529.6 267.7"/>
 <text font-size="29" font-weight="700" fill="#ffffff"><textPath href="#method-2" startOffset="50%">Hypothesis</textPath></text>
 <path fill="#f7bbb1" d="M455.6 515.7A266 266 0 0 1 201.2 547.0L170.1 480.1L233.9 465.3A178 178 0 0 0 404.1 444.4L382.4 506.1Z"/>
@@ -17,6 +17,6 @@
 <path fill="#f7bbb1" d="M35.4 326.9A266 266 0 0 1 135.5 91.0L209.0 97.5L189.9 160.1A178 178 0 0 0 122.9 318.0L80.3 268.3Z"/>
 <path id="method-5" fill="none" d="M89.9 329.5A212.1 212.1 0 0 1 234.4 98.2"/>
 <text font-size="29" font-weight="700" fill="#1d1415"><textPath href="#method-5" startOffset="50%">Conclusion</textPath></text>
-<text class="cycle__title" x="300" y="293" font-size="40" font-weight="700" fill="#1d1415">The scientific</text>
-<text class="cycle__title" x="300" y="335" font-size="40" font-weight="700" fill="#1d1415">method</text>
+<text class="drawing__ink" x="300" y="293" font-size="40" font-weight="700" fill="#1d1415">The scientific</text>
+<text class="drawing__ink" x="300" y="335" font-size="40" font-weight="700" fill="#1d1415">method</text>
 </svg>

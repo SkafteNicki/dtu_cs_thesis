@@ -16,9 +16,9 @@ In terms of the [fish model](starting.md#the-fish-model), the last ~1/6 of the p
 writing. That is only enough time if you already wrote drafts of your background, method and early results during the
 body.
 
-<figure markdown="span">
-  ![scope](figures/student_writing.png){ width="700" }
-  <figcaption> Better start early on the writing process! </figcaption>
+<figure>
+--8<-- "docs/figures/student_writing.svg"
+<figcaption>Better start early on the writing process!</figcaption>
 </figure>
 
 ## Structure

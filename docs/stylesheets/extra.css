@@ -198,23 +198,60 @@
   font-style: normal;
 }
 
-/* Cycles: the PPP cycle and the scientific method, drawn by scripts/figures.py */
-.cycle {
+/* --- Drawings ------------------------------------------------------------ */
+
+/* Inline SVG from scripts/figures.py. The files carry their own light colours;
+   the classes below swap what has to change in dark mode. */
+figure:has(> .drawing) {
+  display: block;
+  width: auto;
+  overflow-x: auto;
+}
+.drawing {
   display: block;
   width: 23rem;
   max-width: 100%;
   margin: 0 auto;
   font-family: var(--display);
 }
-.cycle :is(.cycle__title, .cycle__note) {
+/* Shrunk to a phone the text is unreadable, so these scroll sideways instead */
+.drawing--wide {
+  width: 100%;
+  min-width: 34rem;
+}
+.drawing ~ figcaption {
+  position: sticky;
+  left: 0;
+}
+.drawing text:not([font-weight]) {
+  font-family: var(--md-text-font-family);
+}
+.drawing__ink {
   fill: var(--ink);
 }
-.cycle .cycle__note {
-  font-family: var(--md-text-font-family);
+.drawing__soft {
   fill: var(--ink-soft);
 }
-[data-md-color-scheme="slate"] .cycle__red {
-  fill: #c01f1f; /* DTU red is too dark to read as a shape on black */
+.drawing__line {
+  stroke: var(--ink);
+}
+.drawing__grid {
+  stroke: var(--line);
+}
+[data-md-color-scheme="slate"] {
+  /* DTU red is too dark to read as a shape on black */
+  .drawing__red {
+    fill: #c01f1f;
+  }
+  text.drawing__red {
+    fill: var(--red);
+  }
+  .drawing__red-line {
+    stroke: #d92b2b;
+  }
+  .drawing__tint {
+    fill: var(--tint);
+  }
 }
 
 /* --- Checklists ---------------------------------------------------------- */

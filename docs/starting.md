@@ -13,8 +13,8 @@ students, but it works just as well for a thesis. The horizontal axis is time. T
 doing in parallel: theoretical work (reading, thinking, writing) goes above the line and empirical work (data, code,
 experiments) goes below it.
 
-<figure markdown="span">
-![fish_model](figures/fish_model.png){ width="800" }
+<figure>
+--8<-- "docs/figures/fish_model.svg"
 <figcaption>
 The fish model, adapted for a thesis at DTU Compute from the original by
 <a href="https://www.bardram.net/the-art-of-doing-a-phd/">Jakob E. Bardram (2007)</a>.
@@ -174,7 +174,7 @@ where you first plan your search  strategy by defining your search terms, inclus
 perform the search and finally selects and refine the papers you have found, see figure below.
 
 <figure markdown="span">
-![scientific_method](figures/literature_strategy.jpg){ width="300" }
+![Flowchart of a systematic literature search: planning in six steps, then searching, selecting and refining the papers](figures/literature_strategy.jpg)
 <figcaption>
 From Carrera-Rivera et al. (2022) How-to conduct a systematic literature review: A quick guide for computer science
 research, MethodsX
