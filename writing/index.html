@@ -6,7 +6,11 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
+        <meta name="description" content="Structure, figures, references and how to disclose generative AI.">
       
+      
+      
+        <link rel="canonical" href="https://skaftenicki.github.io/dtu_cs_thesis/writing/">
       
       
         <link rel="prev" href="../code/">
@@ -23,19 +27,19 @@
     
     
       
-        <title>📝 Writing the thesis - DTU Compute Thesis Guide</title>
+        <title>Writing the thesis - DTU Compute Thesis Guide (unofficial)</title>
       
     
     
       
         
       
-      <link rel="stylesheet" href="../assets/stylesheets/classic/main.cfc7948b.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.4ae390e2.min.css">
       
         
           
         
-        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.bf1c5cd6.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.96d1a7e4.min.css">
       
       
 
@@ -45,12 +49,6 @@
       
     
     
-      
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
@@ -62,6 +60,13 @@
 
     
     
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DTU Compute Thesis Guide (unofficial)">
+  <meta property="og:title" content="Writing the thesis">
+  <meta property="og:description" content="Structure, figures, references and how to disclose generative AI.">
+  <link rel="preload" href="../assets/fonts/familjen-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
   </head>
   
   
@@ -72,7 +77,7 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo">
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -97,26 +102,26 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="./.." title="DTU Compute Thesis Guide" class="md-header__button md-logo" aria-label="DTU Compute Thesis Guide" data-md-component="logo">
+    <a href="./.." title="DTU Compute Thesis Guide (unofficial)" class="md-header__button md-logo" aria-label="DTU Compute Thesis Guide (unofficial)" data-md-component="logo">
       
-  <img src="../figures/Corp_Red_RGB.png" alt="DTU Compute Thesis Guide">
+  <img src="../figures/Corp_Red_RGB.png" alt="DTU Compute Thesis Guide (unofficial)">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            DTU Compute Thesis Guide
+            DTU Compute Thesis Guide (unofficial)
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              📝 Writing the thesis
+              Writing the thesis
             
           </span>
         </div>
@@ -129,20 +134,20 @@
     
     
     
-    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="none" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
       </label>
     
   
@@ -158,7 +163,7 @@
       
         <label class="md-header__button md-icon" for="__search" aria-label="Search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
         </label>
         <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
   <button type="button" class="md-search__button">
@@ -205,12 +210,12 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="./.." title="DTU Compute Thesis Guide" class="md-nav__button md-logo" aria-label="DTU Compute Thesis Guide" data-md-component="logo">
+    <a href="./.." title="DTU Compute Thesis Guide (unofficial)" class="md-nav__button md-logo" aria-label="DTU Compute Thesis Guide (unofficial)" data-md-component="logo">
       
-  <img src="../figures/Corp_Red_RGB.png" alt="DTU Compute Thesis Guide">
+  <img src="../figures/Corp_Red_RGB.png" alt="DTU Compute Thesis Guide (unofficial)">
 
     </a>
-    DTU Compute Thesis Guide
+    DTU Compute Thesis Guide (unofficial)
   </label>
   
     <div class="md-nav__source">
@@ -241,7 +246,7 @@
   <span class="md-ellipsis">
     
   
-  🏠 Home
+  Home
 
     
   </span>
@@ -267,7 +272,7 @@
   <span class="md-ellipsis">
     
   
-  🚀 Before starting
+  Before starting
 
     
   </span>
@@ -303,22 +308,27 @@
     
     
     
+      
+        
+        
+      
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-  📖 During the thesis
+  During the thesis
 
     
   </span>
@@ -334,7 +344,7 @@
               <span class="md-nav__icon md-icon"></span>
               
   
-  📖 During the thesis
+  During the thesis
 
             </label>
             <ul class="md-nav__list" data-md-scrollfix>
@@ -353,7 +363,7 @@
   <span class="md-ellipsis">
     
   
-  ✨ Getting started
+  Getting started
 
     
   </span>
@@ -380,7 +390,7 @@
   <span class="md-ellipsis">
     
   
-  📅 Meetings
+  Meetings
 
     
   </span>
@@ -407,7 +417,7 @@
   <span class="md-ellipsis">
     
   
-  💻 Code
+  Code
 
     
   </span>
@@ -431,8 +441,6 @@
     <li class="md-nav__item md-nav__item--active">
       
       
-        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
       
       
       
@@ -443,7 +451,7 @@
   <span class="md-ellipsis">
     
   
-  📝 Writing the thesis
+  Writing the thesis
 
     
   </span>
@@ -460,7 +468,7 @@
   <span class="md-ellipsis">
     
   
-  📝 Writing the thesis
+  Writing the thesis
 
     
   </span>
@@ -487,7 +495,7 @@
   <a href="#structure" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        🏗️ Structure
+        Structure
       </span>
     </span>
   </a>
@@ -498,7 +506,7 @@
   <a href="#figures" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        📊 Figures
+        Figures
       </span>
     </span>
   </a>
@@ -509,7 +517,7 @@
   <a href="#references" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        📖 References
+        References
       </span>
     </span>
   </a>
@@ -520,7 +528,7 @@
   <a href="#generative-ai" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        🤖 Generative AI
+        Generative AI
       </span>
     </span>
   </a>
@@ -531,7 +539,7 @@
   <a href="#miscellaneous" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        🧩 Miscellaneous
+        Miscellaneous
       </span>
     </span>
   </a>
@@ -542,7 +550,7 @@
   <a href="#supervisor-review" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        🔍 Supervisor Review
+        Supervisor Review
       </span>
     </span>
   </a>
@@ -572,7 +580,7 @@
   <span class="md-ellipsis">
     
   
-  📬 Hand-in
+  Hand-in
 
     
   </span>
@@ -607,7 +615,7 @@
   <span class="md-ellipsis">
     
   
-  🎤 The Defense
+  The defense
 
     
   </span>
@@ -625,15 +633,74 @@
   
   
   
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Look things up
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Look things up
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
     <li class="md-nav__item">
-      <a href="../resources/" class="md-nav__link">
+      <a href="../checklist/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  📚 Resources
+  Checklist
 
     
   </span>
@@ -644,9 +711,10 @@
     </li>
   
 
-    
-      
-      
+                
+              
+                
+                  
   
   
   
@@ -659,7 +727,7 @@
   <span class="md-ellipsis">
     
   
-  ❓ FAQ
+  FAQ
 
     
   </span>
@@ -667,6 +735,42 @@
   
 
       </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Resources
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
     </li>
   
 
@@ -681,6 +785,16 @@
               
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
                   
                   <div class="md-sidebar__inner">
                     
@@ -701,7 +815,7 @@
   <a href="#structure" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        🏗️ Structure
+        Structure
       </span>
     </span>
   </a>
@@ -712,7 +826,7 @@
   <a href="#figures" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        📊 Figures
+        Figures
       </span>
     </span>
   </a>
@@ -723,7 +837,7 @@
   <a href="#references" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        📖 References
+        References
       </span>
     </span>
   </a>
@@ -734,7 +848,7 @@
   <a href="#generative-ai" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        🤖 Generative AI
+        Generative AI
       </span>
     </span>
   </a>
@@ -745,7 +859,7 @@
   <a href="#miscellaneous" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        🧩 Miscellaneous
+        Miscellaneous
       </span>
     </span>
   </a>
@@ -756,7 +870,7 @@
   <a href="#supervisor-review" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        🔍 Supervisor Review
+        Supervisor Review
       </span>
     </span>
   </a>
@@ -776,11 +890,34 @@
               
               <article class="md-content__inner md-typeset">
                 
-                  
+  
+    
+    <p class="stage">
+      
+  
+  <svg class="minifish" viewBox="0 0 152 36" aria-hidden="true" focusable="false">
+    <circle cx="5" cy="18" r="4" />
+    <path d="M16 18 56 1V35Z" />
+    <path d="M58 1.4C84 12 98 16.6 114 16.6V19.4C98 19.4 84 24 58 34.6Z" class="on"/>
+    <path d="M116 16.6C124 16 130 12 136 8V28C130 24 124 20 116 19.4Z" class="on"/>
+    <circle cx="147" cy="18" r="4" />
+  </svg>
 
+      <span>From body to tail</span>
+    </p>
   
   
 
+  
+    <a href="https://github.com/SkafteNicki/dtu_cs_thesis/edit/main/docs/writing.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-file-pen" viewBox="0 0 24 24"><path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34"/><path d="M14 2v5a1 1 0 0 0 1 1h5M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z"/></svg>
+    </a>
+  
+  
+
+
+  <h1 id="__skip">Writing the thesis</h1>
 
 <p>There is little to no formal requirements for how you should write your thesis. That said there are some common
 practices that you should follow. For example, since you are a computer science student we very much expect that you
@@ -794,11 +931,31 @@ In terms of the <a href="../starting/#the-fish-model">fish model</a>, the last ~
 writing. That is only enough time if you already wrote drafts of your background, method and early results during the
 body.</p>
 <figure>
-  <a class="glightbox" data-type="image" href="../figures/student_writing.png"><img alt="scope" src="../figures/student_writing.png" width="700" /></a>
-<br />
-<figcaption> Better start early on the writing process! </figcaption>
+<svg class="drawing drawing--wide" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 530" role="img" aria-label="Writing progress over time. The good student writes steadily and is nearly done when the last fifth begins. The bad student only starts there, in the panic zone, and is not finished at the deadline" font-family="sans-serif" text-anchor="middle">
+<rect class="drawing__tint" x="790.0" y="64" width="180.0" height="420" fill="#f5e5e5"/>
+<text class="drawing__red" x="880.0" y="50.0" font-size="25" font-weight="700" text-anchor="middle" fill="#990000">Panic zone</text>
+<text class="drawing__soft" x="0.0" y="24.0" font-size="22" text-anchor="start" fill="#1d1415">Thesis written</text>
+<path class="drawing__grid" d="M70 484H970" stroke="#e3dcdc" stroke-width="2"/>
+<text class="drawing__soft" x="58.0" y="491.0" font-size="22" text-anchor="end" fill="#1d1415">0%</text>
+<path class="drawing__grid" d="M70 274.0H970" stroke="#e3dcdc" stroke-width="2"/>
+<text class="drawing__soft" x="58.0" y="281.0" font-size="22" text-anchor="end" fill="#1d1415">50%</text>
+<path class="drawing__grid" d="M70 64H970" stroke="#e3dcdc" stroke-width="2"/>
+<text class="drawing__soft" x="58.0" y="71.0" font-size="22" text-anchor="end" fill="#1d1415">100%</text>
+<text class="drawing__soft" x="70.0" y="520.0" font-size="22" text-anchor="middle" fill="#1d1415">Start</text>
+<text class="drawing__soft" x="520.0" y="520.0" font-size="22" text-anchor="middle" fill="#1d1415">Halfway</text>
+<text class="drawing__soft" x="970.0" y="520.0" font-size="22" text-anchor="middle" fill="#1d1415">Deadline</text>
+<path class="drawing__line" d="M970 484V64" stroke="#1d1415" stroke-width="3" stroke-dasharray="10 8"/>
+<g fill="none" stroke-width="7" stroke-linejoin="round"><path stroke="#ee8279" d="M70.0 484.0L79.0 484.0L88.0 484.0L97.0 484.0L106.0 484.0L115.0 484.0L124.0 484.0L133.0 484.0L142.0 484.0L151.0 484.0L160.0 484.0L169.0 484.0L178.0 484.0L187.0 484.0L196.0 484.0L205.0 484.0L214.0 484.0L223.0 484.0L232.0 484.0L241.0 484.0L250.0 484.0L259.0 484.0L268.0 484.0L277.0 484.0L286.0 484.0L295.0 484.0L304.0 484.0L313.0 484.0L322.0 484.0L331.0 484.0L340.0 484.0L349.0 484.0L358.0 484.0L367.0 484.0L376.0 484.0L385.0 484.0L394.0 484.0L403.0 484.0L412.0 484.0L421.0 484.0L430.0 484.0L439.0 484.0L448.0 484.0L457.0 484.0L466.0 484.0L475.0 484.0L484.0 484.0L493.0 484.0L502.0 484.0L511.0 484.0L520.0 484.0L529.0 484.0L538.0 484.0L547.0 484.0L556.0 483.9L565.0 483.9L574.0 483.9L583.0 483.9L592.0 483.9L601.0 483.8L610.0 483.8L619.0 483.7L628.0 483.6L637.0 483.5L646.0 483.4L655.0 483.2L664.0 483.0L673.0 482.7L682.0 482.3L691.0 481.8L700.0 481.2L709.0 480.4L718.0 479.4L727.0 478.1L736.0 476.4L745.0 474.3L754.0 471.7L763.0 468.3L772.0 464.1L781.0 458.8L790.0 452.1L799.0 444.0L808.0 433.9L817.0 421.8L826.0 407.4L835.0 390.5L844.0 371.0L853.0 349.3L862.0 325.4L871.0 300.1L880.0 274.0L889.0 247.9L898.0 222.6L907.0 198.7L916.0 177.0L925.0 157.5L934.0 140.6L943.0 126.2L952.0 114.1L961.0 104.0L970.0 95.9"/><path class="drawing__red-line" stroke="#990000" d="M70.0 483.9L79.0 483.9L88.0 483.9L97.0 483.9L106.0 483.9L115.0 483.9L124.0 483.9L133.0 483.9L142.0 483.8L151.0 483.8L160.0 483.8L169.0 483.7L178.0 483.7L187.0 483.6L196.0 483.6L205.0 483.5L214.0 483.4L223.0 483.3L232.0 483.2L241.0 483.1L250.0 483.0L259.0 482.8L268.0 482.6L277.0 482.4L286.0 482.1L295.0 481.8L304.0 481.5L313.0 481.0L322.0 480.6L331.0 480.0L340.0 479.4L349.0 478.6L358.0 477.8L367.0 476.8L376.0 475.7L385.0 474.3L394.0 472.8L403.0 471.1L412.0 469.1L421.0 466.7L430.0 464.1L439.0 461.0L448.0 457.6L457.0 453.6L466.0 449.1L475.0 444.0L484.0 438.2L493.0 431.7L502.0 424.4L511.0 416.3L520.0 407.4L529.0 397.5L538.0 386.8L547.0 375.1L556.0 362.6L565.0 349.3L574.0 335.2L583.0 320.5L592.0 305.3L601.0 289.7L610.0 274.0L619.0 258.3L628.0 242.7L637.0 227.5L646.0 212.8L655.0 198.7L664.0 185.4L673.0 172.9L682.0 161.2L691.0 150.5L700.0 140.6L709.0 131.7L718.0 123.6L727.0 116.3L736.0 109.8L745.0 104.0L754.0 98.9L763.0 94.4L772.0 90.4L781.0 87.0L790.0 83.9L799.0 81.3L808.0 78.9L817.0 76.9L826.0 75.2L835.0 73.7L844.0 72.3L853.0 71.2L862.0 70.2L871.0 69.4L880.0 68.6L889.0 68.0L898.0 67.4L907.0 67.0L916.0 66.5L925.0 66.2L934.0 65.9L943.0 65.6L952.0 65.4L961.0 65.2L970.0 65.0"/></g>
+<text class="drawing__ink" x="610.0" y="169.0" font-size="28" font-weight="700" text-anchor="end" fill="#1d1415">Good student</text>
+<text class="drawing__ink" x="610.0" y="199.0" font-size="24" text-anchor="end" fill="#1d1415">steady progress</text>
+<text class="drawing__ink" x="776.5" y="387.4" font-size="28" font-weight="700" text-anchor="end" fill="#1d1415">Bad student</text>
+<text class="drawing__ink" x="776.5" y="417.4" font-size="24" text-anchor="end" fill="#1d1415">last-minute rush</text>
+</svg>
+
+<figcaption>Better start early on the writing process!</figcaption>
 </figure>
-<h2 id="structure">🏗️ Structure</h2>
+
+<h2 id="structure">Structure</h2>
 <p>Your thesis should follow common academic structure overall which includes but not limited to:</p>
 <ul>
 <li>
@@ -859,7 +1016,7 @@ is better this way:</p>
     by Nael Rashdeen</p>
 </li>
 </ul>
-<h2 id="figures">📊 Figures</h2>
+<h2 id="figures">Figures</h2>
 <blockquote>
 <p>An image is worth a thousand words</p>
 </blockquote>
@@ -879,7 +1036,7 @@ text, make sure that the text is approximately the same size as the main text.</
 <p>Finally, remember to refer to the figures in the text and describe it at least short details. If you do not refer to a
 figure or do not use the figure in the text, it is a good indication that the figure is not needed and should be removed
 from your thesis.</p>
-<h2 id="references">📖 References</h2>
+<h2 id="references">References</h2>
 <p>As part of your thesis you are required to include relevant references and citations. This is standard scientific
 practice. Importantly, anything can count as a reference. This includes but is not limited to:</p>
 <ul>
@@ -896,7 +1053,7 @@ references. There is no strict requirement for how many references you should ha
 have at least 30+ references. For keeping track of your references, you should use a reference manager. There are many
 reference managers out there, but I would recommend <a href="https://www.mendeley.com/">Mendeley</a> since DTU students gets
 extended institutional edition for free.</p>
-<h2 id="generative-ai">🤖 Generative AI</h2>
+<h2 id="generative-ai">Generative AI</h2>
 <blockquote>
 <p>DTU is embracing the use of AI in teaching</p>
 </blockquote>
@@ -926,7 +1083,7 @@ material, including full citations.</p>
 <p>Thus, in the appendix of your thesis you should add a section where you describe how you have used generative AI in your
 thesis. The most up-to-date guidelines regarding DTU rules regarding the use of generative AI can be found
 <a href="https://ai.dtu.dk/">here</a></p>
-<h1 id="miscellaneous">🧩 Miscellaneous</h1>
+<h2 id="miscellaneous">Miscellaneous</h2>
 <ul>
 <li>
 <p>You should in the introduction have one or more research questions that you try to answer in your thesis. It is
@@ -979,7 +1136,7 @@ thesis. The most up-to-date guidelines regarding DTU rules regarding the use of 
 </span></code></pre></div>
 </li>
 </ul>
-<h1 id="supervisor-review">🔍 Supervisor Review</h1>
+<h2 id="supervisor-review">Supervisor Review</h2>
 <p>If you want feedback on your thesis, ask your supervisor if they are willing to do it. There are no formal rules on how
 much/little your supervisor may help with your thesis, but ask them in good time, and they will most likely be happy to
 help you.</p>
@@ -992,18 +1149,27 @@ help you.</p>
 
 
 
+  
+  
 
 
 
 
 
-                
+
+
               </article>
             </div>
           
           
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
         
       </main>
       
@@ -1014,35 +1180,35 @@ help you.</p>
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../code/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 💻 Code">
+          <a href="../code/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Code">
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
             </div>
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Previous
               </span>
               <div class="md-ellipsis">
-                💻 Code
+                Code
               </div>
             </div>
           </a>
         
         
           
-          <a href="../handing_in/" class="md-footer__link md-footer__link--next" aria-label="Next: 📬 Hand-in">
+          <a href="../handing_in/" class="md-footer__link md-footer__link--next" aria-label="Next: Hand-in">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                📬 Hand-in
+                Hand-in
               </div>
             </div>
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </div>
           </a>
         
@@ -1052,6 +1218,10 @@ help you.</p>
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Written by Nicki Skafte Detlefsen. Unofficial, incomplete and opinionated, so ask your supervisor too.
+    </div>
   
   
     Made with
@@ -1113,10 +1283,12 @@ help you.</p>
       
         
         
-      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.instant","navigation.indexes","navigation.expand","content.code.copy","content.code.annotate","navigation.footer","search.suggest","search.highlight"],"redirect":null,"search":"../assets/javascripts/workers/search.7d14d953.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.instant","navigation.indexes","navigation.sections","navigation.top","toc.follow","content.action.edit","content.code.copy","content.code.annotate","navigation.footer","search.suggest","search.highlight"],"redirect":null,"search":"../assets/javascripts/workers/search.7d14d953.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
     
     
       <script src="../assets/javascripts/bundle.67a597eb.min.js"></script>
+      
+        <script src="../javascripts/site.js"></script>
       
     
   </body>
