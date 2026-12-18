@@ -17,6 +17,9 @@ uv sync
 uv run zensical serve
 ```
 
+Common commands are collected in the `justfile`. With [just](https://just.systems/) installed, run `just` to list them, for
+example `just docs` to serve the documentation.
+
 Documentation is online here: <https://skaftenicki.github.io/dtu_cs_thesis/>
 
 ## Adding a page
