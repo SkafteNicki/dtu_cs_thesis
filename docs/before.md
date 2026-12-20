@@ -360,6 +360,11 @@ be done about two weeks before you start the work. For your supervisor to regist
         the end of August depending on if you have a 3 weeks course in June. That said, you can register on alternative
         days but you need to provide a reason for it.
 
+    * **Courses on the side**: Whether you are taking any courses alongside the project, and if so, the total number of
+        ECTS. Every 5 ECTS of courses gives you 3 extra weeks for the project, so this affects your hand-in date.
+
+    * **Special conditions**: Whether you have any special conditions that give you extra time for the project.
+
     * If **company project** please also provide:
         * Company name
         * Company address
