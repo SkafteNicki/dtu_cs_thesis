@@ -343,13 +343,13 @@ be done about two weeks before you start the work. For your supervisor to regist
 
 !!! note "Registration information"
 
-    * **Title**: The overall title for the project
+    * **Title** (in both Danish and English): The overall title for the project
 
-    * **Description**: A short (5-10 lines) description of the project, that motivates the project and gives an overview
-        of the work to be done. You do not fix the project description in stone, but it is a good idea to have a clear
-        idea of what you want to do. The description should also make it clear that the project falls within the
-        programme specification of your study line, i.e. that it matches the programme specific learning objectives
-        (see [Read the rules](#read-the-rules)).
+    * **Description** (in both Danish and English): A short (5-10 lines) description of the project, that motivates the
+        project and gives an overview of the work to be done. You do not fix the project description in stone, but it is
+        a good idea to have a clear idea of what you want to do. The description should also make it clear that the
+        project falls within the programme specification of your study line, i.e. that it matches the programme specific
+        learning objectives (see [Read the rules](#read-the-rules)).
 
     * **Number of ECTS**: A master thesis can be 30, 32.5 or 35 ECTS (the default is 30 ECTS). A bachelor thesis can be
         15, 17.5 or 20 ECTS.
@@ -377,8 +377,6 @@ be done about two weeks before you start the work. For your supervisor to regist
 
     * **Supervisor information**: If you have more than one supervisor, you need to provide the email-initials of the
         ones that are not registering the thesis.
-
-Note that the title and description should be provided in both Danish and English.
 
 ## Setting expectations
 
